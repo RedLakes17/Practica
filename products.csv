@@ -1,0 +1,251 @@
+product_id,category,subcategory,brand,unit_cost,unit_price
+P10000,Deportes,Aire libre,Marca17,9.98,16.54
+P10001,Hogar,Muebles,Marca39,14.04,20.99
+P10002,Hogar,Decoración,Marca24,7.02,9.91
+P10003,Alimentos,Snacks,Marca3,14.38,21.49
+P10004,Hogar,Muebles,Marca30,13.7,21.84
+P10005,Electrónica,Accesorios,Marca13,16.97,33.93
+P10006,Juguetes,Construcción,Marca19,16.82,28.05
+P10007,Juguetes,Educativos,Marca7,6.53,11.95
+P10008,Alimentos,Despensa,Marca9,26.59,47.02
+P10009,Juguetes,Educativos,Marca19,15.66,27.83
+P10010,Mascotas,Gatos,Marca45,13.87,27.63
+P10011,Alimentos,Despensa,Marca40,9.86,24.4
+P10012,Juguetes,Figuras,Marca22,9.59,17.98
+P10013,Electrónica,Accesorios,Marca18,17.32,27.96
+P10014,Belleza,Maquillaje,Marca23,15.18,32.63
+P10015,Moda,Ropa,Marca2,5.17,8.6
+P10016,Moda,Ropa,Marca50,14.03,17.76
+P10017,Juguetes,Figuras,Marca50,14.78,21.05
+P10018,Deportes,Gym,Marca11,21.87,28.61
+P10019,Hogar,Limpieza,Marca31,32.08,50.2
+P10020,Electrónica,Audio,Marca33,11.07,15.44
+P10021,Deportes,Gym,Marca14,9.6,18.2
+P10022,Mascotas,Perros,Marca16,9.66,18.04
+P10023,Deportes,Aire libre,Marca11,5.31,15.17
+P10024,Juguetes,Educativos,Marca33,14.31,19.92
+P10025,Electrónica,Telefonía,Marca7,29.38,38.96
+P10026,Moda,Calzado,Marca31,7.1,13.04
+P10027,Hogar,Muebles,Marca48,18.22,31.71
+P10028,Moda,Ropa,Marca46,4.64,8.84
+P10029,Deportes,Fútbol,Marca47,11.18,17.52
+P10030,Mascotas,Accesorios,Marca14,14.34,20.13
+P10031,Hogar,Limpieza,Marca28,28.53,67.01
+P10032,Belleza,Fragancias,Marca43,13.33,20.8
+P10033,Deportes,Ciclismo,Marca16,3.75,6.55
+P10034,Moda,Calzado,Marca19,4.52,7.39
+P10035,Moda,Ropa,Marca17,16.17,25.04
+P10036,Juguetes,Construcción,Marca26,20.6,35.45
+P10037,Moda,Accesorios,Marca6,18.12,30.73
+P10038,Electrónica,Cómputo,Marca43,15.7,27.13
+P10039,Deportes,Fútbol,Marca49,34.34,49.27
+P10040,Alimentos,Snacks,Marca9,11.39,17.75
+P10041,Alimentos,Despensa,Marca50,26.11,41.97
+P10042,Mascotas,Perros,Marca17,4.36,9.21
+P10043,Hogar,Muebles,Marca31,8.01,14.25
+P10044,Moda,Calzado,Marca12,5.73,8.3
+P10045,Juguetes,Educativos,Marca23,12.56,20.8
+P10046,Juguetes,Educativos,Marca5,15.89,23.86
+P10047,Moda,Accesorios,Marca43,20.4,26.27
+P10048,Electrónica,Accesorios,Marca36,17.92,25.46
+P10049,Juguetes,Construcción,Marca36,8.57,14.06
+P10050,Alimentos,Snacks,Marca3,12.02,21.89
+P10051,Hogar,Cocina,Marca24,3.5,9.99
+P10052,Deportes,Aire libre,Marca17,32.42,55.59
+P10053,Belleza,Maquillaje,Marca39,11.6,20.45
+P10054,Electrónica,Cómputo,Marca26,11.69,18.3
+P10055,Mascotas,Accesorios,Marca4,37.21,63.65
+P10056,Mascotas,Gatos,Marca45,6.61,11.64
+P10057,Juguetes,Construcción,Marca12,5.27,12.49
+P10058,Deportes,Ciclismo,Marca1,6.43,12.71
+P10059,Belleza,Fragancias,Marca21,15.25,23.55
+P10060,Mascotas,Accesorios,Marca19,24.52,31.78
+P10061,Moda,Ropa,Marca21,22.57,38.24
+P10062,Moda,Calzado,Marca18,72.64,114.8
+P10063,Hogar,Cocina,Marca43,4.42,6.36
+P10064,Belleza,Cuidado piel,Marca3,18.34,35.35
+P10065,Moda,Ropa,Marca49,11.18,17.56
+P10066,Mascotas,Perros,Marca44,9.08,17.26
+P10067,Moda,Ropa,Marca32,11.61,16.91
+P10068,Alimentos,Bebidas,Marca10,8.75,14.22
+P10069,Juguetes,Figuras,Marca40,42.45,67.4
+P10070,Mascotas,Perros,Marca15,21.22,40.67
+P10071,Mascotas,Perros,Marca5,16.69,24.88
+P10072,Mascotas,Perros,Marca4,44.61,55.18
+P10073,Hogar,Limpieza,Marca28,4.94,9.9
+P10074,Deportes,Aire libre,Marca4,6.25,11.04
+P10075,Mascotas,Accesorios,Marca15,4.14,6.64
+P10076,Moda,Ropa,Marca17,10.94,16.12
+P10077,Alimentos,Snacks,Marca44,14.71,27.03
+P10078,Mascotas,Gatos,Marca3,9.13,26.09
+P10079,Electrónica,Cómputo,Marca10,19.74,26.83
+P10080,Electrónica,Telefonía,Marca47,7.11,10.52
+P10081,Deportes,Aire libre,Marca42,16.91,39.72
+P10082,Belleza,Cuidado piel,Marca23,15.28,28.33
+P10083,Hogar,Muebles,Marca18,28.83,38.09
+P10084,Alimentos,Bebidas,Marca1,5.87,7.88
+P10085,Juguetes,Figuras,Marca35,20.52,29.57
+P10086,Alimentos,Bebidas,Marca31,7.01,12.03
+P10087,Electrónica,Telefonía,Marca44,11.76,19.33
+P10088,Electrónica,Accesorios,Marca1,19.84,33.81
+P10089,Deportes,Aire libre,Marca3,18.47,25.91
+P10090,Belleza,Maquillaje,Marca3,7.54,14.72
+P10091,Belleza,Fragancias,Marca37,12.79,24.63
+P10092,Deportes,Ciclismo,Marca19,6.86,9.79
+P10093,Mascotas,Accesorios,Marca29,29.13,48.92
+P10094,Alimentos,Despensa,Marca25,16.0,21.69
+P10095,Electrónica,Audio,Marca33,25.58,48.0
+P10096,Alimentos,Snacks,Marca36,10.64,17.89
+P10097,Alimentos,Bebidas,Marca29,9.1,17.92
+P10098,Hogar,Cocina,Marca26,9.32,15.51
+P10099,Electrónica,Cómputo,Marca4,18.76,41.5
+P10100,Belleza,Cuidado piel,Marca49,8.84,16.03
+P10101,Juguetes,Construcción,Marca14,16.48,36.12
+P10102,Alimentos,Despensa,Marca50,13.05,19.5
+P10103,Electrónica,Audio,Marca27,5.04,7.5
+P10104,Alimentos,Snacks,Marca33,7.44,17.42
+P10105,Hogar,Decoración,Marca22,8.87,12.09
+P10106,Mascotas,Gatos,Marca48,21.28,25.04
+P10107,Moda,Ropa,Marca3,7.26,12.01
+P10108,Electrónica,Telefonía,Marca23,22.91,42.76
+P10109,Deportes,Ciclismo,Marca21,19.75,23.23
+P10110,Moda,Accesorios,Marca41,10.32,22.05
+P10111,Alimentos,Despensa,Marca23,21.89,36.36
+P10112,Deportes,Aire libre,Marca4,27.03,43.74
+P10113,Deportes,Ciclismo,Marca21,17.8,24.24
+P10114,Deportes,Fútbol,Marca37,9.82,15.44
+P10115,Electrónica,Telefonía,Marca43,4.65,8.46
+P10116,Belleza,Fragancias,Marca31,8.2,16.25
+P10117,Alimentos,Despensa,Marca21,9.58,16.94
+P10118,Moda,Calzado,Marca26,13.06,26.16
+P10119,Hogar,Muebles,Marca41,12.06,19.94
+P10120,Belleza,Maquillaje,Marca35,20.15,37.07
+P10121,Alimentos,Bebidas,Marca38,7.65,16.98
+P10122,Mascotas,Accesorios,Marca24,17.2,23.71
+P10123,Mascotas,Perros,Marca11,27.47,49.92
+P10124,Electrónica,Cómputo,Marca41,14.25,30.12
+P10125,Deportes,Aire libre,Marca29,13.8,23.66
+P10126,Hogar,Limpieza,Marca47,10.38,17.1
+P10127,Alimentos,Despensa,Marca3,7.14,16.78
+P10128,Moda,Ropa,Marca1,9.33,14.73
+P10129,Alimentos,Bebidas,Marca19,8.78,17.73
+P10130,Belleza,Cuidado piel,Marca46,29.77,38.61
+P10131,Mascotas,Gatos,Marca49,14.01,21.47
+P10132,Juguetes,Figuras,Marca22,6.11,10.91
+P10133,Belleza,Fragancias,Marca14,37.24,70.87
+P10134,Alimentos,Bebidas,Marca49,17.52,29.72
+P10135,Hogar,Limpieza,Marca14,6.98,10.55
+P10136,Alimentos,Bebidas,Marca44,11.24,18.82
+P10137,Alimentos,Bebidas,Marca16,15.16,26.22
+P10138,Electrónica,Cómputo,Marca33,41.33,68.22
+P10139,Moda,Calzado,Marca13,6.81,12.62
+P10140,Hogar,Limpieza,Marca38,24.92,44.06
+P10141,Alimentos,Snacks,Marca49,22.24,56.81
+P10142,Deportes,Aire libre,Marca12,11.73,16.82
+P10143,Moda,Calzado,Marca38,13.08,20.77
+P10144,Belleza,Fragancias,Marca39,6.88,13.17
+P10145,Hogar,Decoración,Marca33,17.15,21.71
+P10146,Belleza,Cuidado piel,Marca33,14.61,24.0
+P10147,Mascotas,Perros,Marca29,18.09,36.44
+P10148,Alimentos,Despensa,Marca5,32.36,47.19
+P10149,Belleza,Cuidado piel,Marca6,10.02,15.66
+P10150,Belleza,Fragancias,Marca31,4.82,7.54
+P10151,Electrónica,Accesorios,Marca16,13.5,24.22
+P10152,Belleza,Maquillaje,Marca31,18.87,29.26
+P10153,Deportes,Fútbol,Marca25,16.35,28.49
+P10154,Deportes,Aire libre,Marca48,13.22,20.17
+P10155,Moda,Calzado,Marca46,10.83,26.44
+P10156,Alimentos,Bebidas,Marca33,33.9,60.9
+P10157,Juguetes,Figuras,Marca13,23.82,30.85
+P10158,Mascotas,Perros,Marca10,10.26,19.61
+P10159,Belleza,Maquillaje,Marca24,9.8,18.17
+P10160,Belleza,Cuidado piel,Marca10,12.3,22.16
+P10161,Hogar,Limpieza,Marca41,31.34,65.5
+P10162,Electrónica,Accesorios,Marca31,8.33,21.98
+P10163,Juguetes,Construcción,Marca13,13.99,24.24
+P10164,Moda,Accesorios,Marca3,11.27,18.37
+P10165,Mascotas,Perros,Marca50,28.21,47.44
+P10166,Juguetes,Educativos,Marca34,46.55,79.51
+P10167,Belleza,Maquillaje,Marca49,19.43,32.15
+P10168,Hogar,Decoración,Marca28,18.1,25.78
+P10169,Alimentos,Bebidas,Marca19,14.57,25.08
+P10170,Electrónica,Accesorios,Marca23,3.19,5.87
+P10171,Alimentos,Bebidas,Marca45,21.94,38.36
+P10172,Moda,Ropa,Marca32,17.49,26.59
+P10173,Juguetes,Educativos,Marca13,23.51,31.72
+P10174,Moda,Calzado,Marca33,8.6,16.01
+P10175,Belleza,Fragancias,Marca34,11.88,19.48
+P10176,Moda,Accesorios,Marca33,12.15,19.17
+P10177,Alimentos,Despensa,Marca5,22.67,45.28
+P10178,Hogar,Limpieza,Marca3,11.77,19.55
+P10179,Moda,Calzado,Marca7,38.81,85.59
+P10180,Deportes,Gym,Marca24,13.44,31.77
+P10181,Hogar,Cocina,Marca22,7.26,11.41
+P10182,Juguetes,Figuras,Marca45,12.75,22.71
+P10183,Electrónica,Cómputo,Marca23,10.29,16.59
+P10184,Electrónica,Telefonía,Marca30,3.94,6.58
+P10185,Belleza,Maquillaje,Marca18,32.18,64.05
+P10186,Belleza,Cuidado piel,Marca32,22.28,37.41
+P10187,Deportes,Ciclismo,Marca7,16.1,33.78
+P10188,Juguetes,Construcción,Marca33,20.02,27.09
+P10189,Alimentos,Bebidas,Marca5,4.97,10.71
+P10190,Electrónica,Telefonía,Marca49,10.65,18.35
+P10191,Electrónica,Cómputo,Marca28,20.15,40.65
+P10192,Electrónica,Cómputo,Marca8,8.58,13.06
+P10193,Alimentos,Despensa,Marca15,3.04,5.37
+P10194,Electrónica,Cómputo,Marca4,11.74,21.41
+P10195,Moda,Ropa,Marca34,15.44,22.53
+P10196,Juguetes,Figuras,Marca5,16.04,26.61
+P10197,Hogar,Muebles,Marca33,24.75,37.98
+P10198,Hogar,Decoración,Marca5,18.05,35.97
+P10199,Deportes,Ciclismo,Marca38,13.17,28.65
+P10200,Moda,Calzado,Marca34,30.7,50.27
+P10201,Electrónica,Accesorios,Marca26,5.6,9.86
+P10202,Electrónica,Audio,Marca1,22.01,33.21
+P10203,Belleza,Maquillaje,Marca4,21.15,35.73
+P10204,Belleza,Maquillaje,Marca39,7.24,11.66
+P10205,Deportes,Aire libre,Marca26,4.36,9.96
+P10206,Electrónica,Audio,Marca33,12.37,15.68
+P10207,Deportes,Aire libre,Marca33,9.63,16.5
+P10208,Moda,Accesorios,Marca8,25.82,38.55
+P10209,Hogar,Limpieza,Marca20,8.76,16.97
+P10210,Electrónica,Accesorios,Marca16,9.26,14.68
+P10211,Juguetes,Construcción,Marca21,7.99,17.0
+P10212,Alimentos,Snacks,Marca45,30.97,48.0
+P10213,Moda,Ropa,Marca26,13.96,24.73
+P10214,Electrónica,Cómputo,Marca23,13.28,22.03
+P10215,Alimentos,Bebidas,Marca18,15.39,22.97
+P10216,Juguetes,Educativos,Marca31,25.39,53.26
+P10217,Belleza,Cuidado piel,Marca42,8.32,15.65
+P10218,Deportes,Gym,Marca12,34.88,54.02
+P10219,Belleza,Cuidado piel,Marca1,22.55,27.84
+P10220,Hogar,Limpieza,Marca42,13.06,22.28
+P10221,Belleza,Cuidado piel,Marca9,72.51,110.01
+P10222,Electrónica,Accesorios,Marca3,7.67,13.02
+P10223,Juguetes,Educativos,Marca26,15.76,19.84
+P10224,Belleza,Cuidado piel,Marca9,4.98,11.71
+P10225,Electrónica,Accesorios,Marca42,26.48,43.44
+P10226,Hogar,Decoración,Marca16,29.57,67.59
+P10227,Alimentos,Bebidas,Marca24,23.39,66.82
+P10228,Juguetes,Figuras,Marca50,32.2,51.13
+P10229,Belleza,Fragancias,Marca14,13.38,21.79
+P10230,Deportes,Ciclismo,Marca3,11.26,19.7
+P10231,Deportes,Gym,Marca34,5.3,9.0
+P10232,Juguetes,Figuras,Marca33,70.74,83.22
+P10233,Deportes,Ciclismo,Marca50,18.66,32.5
+P10234,Belleza,Maquillaje,Marca24,11.89,18.26
+P10235,Belleza,Fragancias,Marca9,29.12,54.43
+P10236,Juguetes,Construcción,Marca13,8.62,13.69
+P10237,Belleza,Cuidado piel,Marca2,18.04,31.31
+P10238,Alimentos,Snacks,Marca7,12.36,22.12
+P10239,Electrónica,Telefonía,Marca48,28.14,35.99
+P10240,Hogar,Cocina,Marca21,16.95,23.61
+P10241,Alimentos,Despensa,Marca19,6.3,10.27
+P10242,Alimentos,Despensa,Marca25,9.49,25.67
+P10243,Deportes,Aire libre,Marca47,25.96,46.03
+P10244,Electrónica,Audio,Marca22,20.49,24.11
+P10245,Juguetes,Educativos,Marca11,22.54,39.06
+P10246,Mascotas,Perros,Marca33,9.31,13.1
+P10247,Deportes,Fútbol,Marca32,17.97,24.15
+P10248,Electrónica,Cómputo,Marca21,10.49,16.87
+P10249,Belleza,Maquillaje,Marca39,19.81,38.41

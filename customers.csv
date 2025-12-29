@@ -1,0 +1,1201 @@
+customer_id,signup_date,first_name,last_name,age,gender,region,state,city,loyalty_tier
+C100000,2025-01-31,Name0,Surname0,21,M,Centro,Hidalgo,Ciudad Hid-110,None
+C100001,2024-05-10,Name1,Surname1,27,M,Bajío,Guanajuato,Ciudad Gua-184,None
+C100002,2025-07-18,Name2,Surname2,24,F,Occidente,Nayarit,Ciudad Nay-22,Silver
+C100003,2025-02-04,Name3,Surname3,50,F,CDMX,CDMX,Miguel Hidalgo,Silver
+C100004,2024-12-31,Name4,Surname4,42,M,Centro,Estado de México,Toluca,Gold
+C100005,2024-11-10,Name5,Surname5,45,M,Bajío,Querétaro,Ciudad Que-195,Platinum
+C100006,2022-05-02,Name6,Surname6,40,M,Centro,Hidalgo,Ciudad Hid-56,None
+C100007,2023-04-12,Name7,Surname7,24,M,Centro,Tlaxcala,Ciudad Tla-119,None
+C100008,2025-05-23,Name8,Surname8,29,F,Centro,Hidalgo,Ciudad Hid-147,None
+C100009,2022-11-27,Name9,Surname9,38,F,Centro,Tlaxcala,Ciudad Tla-57,Silver
+C100010,2022-03-29,Name10,Surname10,23,M,CDMX,CDMX,Benito Juárez,Gold
+C100011,2025-10-28,Name11,Surname11,40,M,Centro,Hidalgo,Ciudad Hid-172,None
+C100012,2025-01-28,Name12,Surname12,32,X,Sur,Guerrero,Ciudad Gue-35,None
+C100013,2024-05-21,Name13,Surname13,31,M,Sureste,Veracruz,Ciudad Ver-114,None
+C100014,2022-05-11,Name14,Surname14,40,F,Bajío,Querétaro,Ciudad Que-125,Gold
+C100015,2025-08-25,Name15,Surname15,38,M,Centro,Estado de México,Naucalpan,None
+C100016,2024-02-09,Name16,Surname16,31,F,Occidente,Jalisco,Guadalajara,None
+C100017,2022-12-10,Name17,Surname17,44,M,CDMX,CDMX,Iztapalapa,None
+C100018,2024-03-16,Name18,Surname18,24,F,Occidente,Colima,Ciudad Col-129,Gold
+C100019,2023-01-21,Name19,Surname19,40,F,Norte,Coahuila,Ciudad Coa-52,Silver
+C100020,2025-04-30,Name20,Surname20,39,M,Bajío,San Luis Potosí,Ciudad San-85,Silver
+C100021,2024-08-13,Name21,Surname21,31,M,CDMX,CDMX,Miguel Hidalgo,None
+C100022,2022-10-04,Name22,Surname22,37,M,CDMX,CDMX,Cuauhtémoc,None
+C100023,2025-03-30,Name23,Surname23,23,M,Centro,Estado de México,Tlalnepantla,Silver
+C100024,2023-04-05,Name24,Surname24,42,M,CDMX,CDMX,Benito Juárez,Platinum
+C100025,2025-08-30,Name25,Surname25,32,M,Centro,Morelos,Ciudad Mor-198,None
+C100026,2022-01-22,Name26,Surname26,29,F,Centro,Morelos,Ciudad Mor-165,None
+C100027,2022-09-10,Name27,Surname27,43,M,Sur,Guerrero,Ciudad Gue-65,None
+C100028,2024-01-18,Name28,Surname28,28,M,Centro,Estado de México,Naucalpan,None
+C100029,2024-05-06,Name29,Surname29,21,F,Centro,Morelos,Ciudad Mor-179,Gold
+C100030,2023-04-20,Name30,Surname30,20,M,Norte,Chihuahua,Ciudad Chi-129,None
+C100031,2024-12-18,Name31,Surname31,39,F,Sur,Guerrero,Ciudad Gue-21,None
+C100032,2023-05-26,Name32,Surname32,22,M,CDMX,CDMX,Iztapalapa,None
+C100033,2023-12-01,Name33,Surname33,50,F,CDMX,CDMX,Benito Juárez,None
+C100034,2024-09-02,Name34,Surname34,18,F,CDMX,CDMX,Miguel Hidalgo,None
+C100035,2022-07-09,Name35,Surname35,49,F,Centro,Morelos,Ciudad Mor-181,None
+C100036,2024-08-15,Name36,Surname36,36,X,Occidente,Nayarit,Ciudad Nay-16,None
+C100037,2023-11-18,Name37,Surname37,33,M,Occidente,Jalisco,Tlajomulco,Silver
+C100038,2024-08-15,Name38,Surname38,29,F,Norte,Baja California,Ciudad Baj-123,None
+C100039,2023-07-17,Name39,Surname39,38,M,Bajío,San Luis Potosí,Ciudad San-61,None
+C100040,2025-06-21,Name40,Surname40,34,M,Sur,Chiapas,Ciudad Chi-54,Platinum
+C100041,2024-04-11,Name41,Surname41,44,M,Norte,Chihuahua,Ciudad Chi-168,Silver
+C100042,2025-02-28,Name42,Surname42,35,F,Centro,Puebla,San Pedro Cholula,Silver
+C100043,2023-10-09,Name43,Surname43,35,M,Centro,Hidalgo,Ciudad Hid-26,None
+C100044,2022-01-21,Name44,Surname44,31,F,Centro,Tlaxcala,Ciudad Tla-80,None
+C100045,2024-04-20,Name45,Surname45,33,F,Sur,Oaxaca,Ciudad Oax-65,None
+C100046,2022-06-16,Name46,Surname46,37,F,Occidente,Nayarit,Ciudad Nay-100,None
+C100047,2025-07-21,Name47,Surname47,19,F,Occidente,Michoacán,Ciudad Mic-74,None
+C100048,2023-01-23,Name48,Surname48,22,M,CDMX,CDMX,Benito Juárez,Gold
+C100049,2023-08-24,Name49,Surname49,41,M,Centro,Hidalgo,Ciudad Hid-192,None
+C100050,2022-11-12,Name50,Surname50,36,M,Bajío,Querétaro,Ciudad Que-171,None
+C100051,2022-01-14,Name51,Surname51,32,M,Occidente,Nayarit,Ciudad Nay-17,Silver
+C100052,2022-08-30,Name52,Surname52,34,M,CDMX,CDMX,Benito Juárez,None
+C100053,2024-02-16,Name53,Surname53,37,M,Sureste,Tabasco,Ciudad Tab-121,Silver
+C100054,2025-10-01,Name54,Surname54,29,M,CDMX,CDMX,Coyoacán,Silver
+C100055,2023-07-19,Name55,Surname55,27,F,Occidente,Colima,Ciudad Col-187,Silver
+C100056,2024-06-16,Name56,Surname56,36,F,CDMX,CDMX,Coyoacán,Platinum
+C100057,2025-09-25,Name57,Surname57,25,M,Centro,Puebla,San Andrés Cholula,None
+C100058,2022-04-02,Name58,Surname58,38,F,Norte,Baja California,Ciudad Baj-23,None
+C100059,2025-10-22,Name59,Surname59,19,M,Centro,Morelos,Ciudad Mor-135,Gold
+C100060,2024-08-13,Name60,Surname60,43,M,Centro,Estado de México,Toluca,Silver
+C100061,2023-05-24,Name61,Surname61,38,F,Bajío,Aguascalientes,Ciudad Agu-172,None
+C100062,2024-02-15,Name62,Surname62,36,F,CDMX,CDMX,Coyoacán,Gold
+C100063,2022-02-04,Name63,Surname63,43,M,Sur,Guerrero,Ciudad Gue-181,None
+C100064,2022-07-25,Name64,Surname64,49,X,Bajío,Aguascalientes,Ciudad Agu-71,Gold
+C100065,2025-01-09,Name65,Surname65,43,F,Bajío,Guanajuato,Ciudad Gua-108,None
+C100066,2024-10-22,Name66,Surname66,18,F,Norte,Sonora,Ciudad Son-79,None
+C100067,2024-10-18,Name67,Surname67,22,F,Norte,Baja California,Ciudad Baj-162,Gold
+C100068,2023-07-20,Name68,Surname68,28,F,Bajío,Querétaro,Ciudad Que-46,None
+C100069,2025-02-03,Name69,Surname69,34,M,Occidente,Michoacán,Ciudad Mic-196,None
+C100070,2023-12-04,Name70,Surname70,39,M,CDMX,CDMX,Cuauhtémoc,None
+C100071,2023-02-06,Name71,Surname71,27,M,Centro,Puebla,Puebla,Platinum
+C100072,2023-12-31,Name72,Surname72,36,M,Norte,Tamaulipas,Ciudad Tam-78,Gold
+C100073,2022-06-11,Name73,Surname73,27,F,Occidente,Nayarit,Ciudad Nay-16,Silver
+C100074,2022-07-21,Name74,Surname74,28,M,Centro,Tlaxcala,Ciudad Tla-71,Silver
+C100075,2024-09-22,Name75,Surname75,21,F,Norte,Coahuila,Ciudad Coa-96,Gold
+C100076,2022-09-27,Name76,Surname76,26,F,CDMX,CDMX,Cuauhtémoc,None
+C100077,2024-03-26,Name77,Surname77,22,F,Norte,Chihuahua,Ciudad Chi-147,None
+C100078,2025-07-18,Name78,Surname78,25,F,CDMX,CDMX,Benito Juárez,Silver
+C100079,2023-04-01,Name79,Surname79,43,F,Centro,Hidalgo,Ciudad Hid-2,None
+C100080,2025-06-29,Name80,Surname80,25,M,Centro,Morelos,Ciudad Mor-10,None
+C100081,2024-10-13,Name81,Surname81,58,F,Occidente,Colima,Ciudad Col-178,None
+C100082,2022-10-23,Name82,Surname82,38,M,CDMX,CDMX,Cuauhtémoc,None
+C100083,2023-12-21,Name83,Surname83,36,F,Occidente,Jalisco,Tlaquepaque,Gold
+C100084,2022-12-04,Name84,Surname84,26,M,CDMX,CDMX,Coyoacán,None
+C100085,2024-05-28,Name85,Surname85,40,F,Norte,Sonora,Ciudad Son-125,Silver
+C100086,2024-12-12,Name86,Surname86,29,F,CDMX,CDMX,Benito Juárez,None
+C100087,2024-03-02,Name87,Surname87,35,M,Centro,Estado de México,Toluca,None
+C100088,2022-08-05,Name88,Surname88,57,M,CDMX,CDMX,Coyoacán,None
+C100089,2024-02-03,Name89,Surname89,33,X,Bajío,San Luis Potosí,Ciudad San-81,Silver
+C100090,2022-07-07,Name90,Surname90,44,F,Sur,Chiapas,Ciudad Chi-140,Silver
+C100091,2023-01-15,Name91,Surname91,28,F,Occidente,Colima,Ciudad Col-70,Gold
+C100092,2023-05-08,Name92,Surname92,34,F,Norte,Coahuila,Ciudad Coa-150,Silver
+C100093,2024-11-30,Name93,Surname93,50,M,Norte,Nuevo León,Guadalupe,Silver
+C100094,2025-03-26,Name94,Surname94,28,M,CDMX,CDMX,Coyoacán,Silver
+C100095,2022-01-15,Name95,Surname95,50,M,Bajío,Querétaro,Ciudad Que-32,Gold
+C100096,2022-03-06,Name96,Surname96,40,F,CDMX,CDMX,Benito Juárez,Silver
+C100097,2023-06-05,Name97,Surname97,29,M,Centro,Tlaxcala,Ciudad Tla-105,None
+C100098,2025-09-29,Name98,Surname98,40,F,Centro,Puebla,San Andrés Cholula,None
+C100099,2025-02-26,Name99,Surname99,43,F,Norte,Sonora,Ciudad Son-84,Silver
+C100100,2023-10-10,Name100,Surname100,40,F,Sureste,Yucatán,Ciudad Yuc-129,Silver
+C100101,2024-12-22,Name101,Surname101,20,F,CDMX,CDMX,Coyoacán,None
+C100102,2025-03-08,Name102,Surname102,27,X,Sureste,Tabasco,Ciudad Tab-182,Gold
+C100103,2023-08-16,Name103,Surname103,32,M,Centro,Estado de México,Toluca,Platinum
+C100104,2023-01-27,Name104,Surname104,33,F,CDMX,CDMX,Benito Juárez,None
+C100105,2023-02-23,Name105,Surname105,40,F,CDMX,CDMX,Iztapalapa,Gold
+C100106,2022-10-16,Name106,Surname106,36,F,Centro,Hidalgo,Ciudad Hid-58,None
+C100107,2023-01-14,Name107,Surname107,22,F,CDMX,CDMX,Cuauhtémoc,None
+C100108,2022-08-19,Name108,Surname108,37,M,Sureste,Tabasco,Ciudad Tab-198,None
+C100109,2024-10-14,Name109,Surname109,39,M,Sur,Chiapas,Ciudad Chi-146,None
+C100110,2022-02-10,Name110,Surname110,39,F,CDMX,CDMX,Miguel Hidalgo,Gold
+C100111,2024-11-17,Name111,Surname111,44,M,Centro,Puebla,Puebla,None
+C100112,2022-05-15,Name112,Surname112,42,F,Centro,Tlaxcala,Ciudad Tla-134,None
+C100113,2022-07-20,Name113,Surname113,38,F,Sureste,Veracruz,Ciudad Ver-45,None
+C100114,2024-02-19,Name114,Surname114,33,M,Norte,Tamaulipas,Ciudad Tam-97,None
+C100115,2024-07-18,Name115,Surname115,19,F,CDMX,CDMX,Miguel Hidalgo,None
+C100116,2024-11-22,Name116,Surname116,38,M,CDMX,CDMX,Iztapalapa,Silver
+C100117,2024-12-07,Name117,Surname117,36,F,CDMX,CDMX,Cuauhtémoc,None
+C100118,2023-05-18,Name118,Surname118,36,F,Sureste,Quintana Roo,Ciudad Qui-23,Gold
+C100119,2023-02-11,Name119,Surname119,23,F,Centro,Hidalgo,Ciudad Hid-23,Gold
+C100120,2024-03-15,Name120,Surname120,24,M,Centro,Hidalgo,Ciudad Hid-154,None
+C100121,2022-04-09,Name121,Surname121,43,M,Norte,Baja California,Ciudad Baj-135,Gold
+C100122,2023-11-15,Name122,Surname122,34,F,Occidente,Nayarit,Ciudad Nay-79,None
+C100123,2023-12-27,Name123,Surname123,40,F,Centro,Morelos,Ciudad Mor-44,None
+C100124,2024-08-18,Name124,Surname124,34,F,Centro,Hidalgo,Ciudad Hid-27,None
+C100125,2023-09-05,Name125,Surname125,34,M,CDMX,CDMX,Cuauhtémoc,None
+C100126,2023-10-05,Name126,Surname126,42,M,Sureste,Yucatán,Ciudad Yuc-26,None
+C100127,2024-10-25,Name127,Surname127,29,M,Centro,Estado de México,Tlalnepantla,Silver
+C100128,2025-05-26,Name128,Surname128,35,F,Occidente,Colima,Ciudad Col-97,None
+C100129,2023-05-18,Name129,Surname129,30,M,Sur,Guerrero,Ciudad Gue-36,Silver
+C100130,2024-02-06,Name130,Surname130,30,M,Norte,Baja California,Ciudad Baj-109,None
+C100131,2023-02-02,Name131,Surname131,31,F,Norte,Baja California,Ciudad Baj-55,Silver
+C100132,2024-05-20,Name132,Surname132,36,M,Centro,Morelos,Ciudad Mor-192,None
+C100133,2024-03-05,Name133,Surname133,30,X,CDMX,CDMX,Coyoacán,None
+C100134,2023-01-28,Name134,Surname134,45,F,Centro,Tlaxcala,Ciudad Tla-185,None
+C100135,2022-07-26,Name135,Surname135,26,F,Sureste,Veracruz,Ciudad Ver-69,None
+C100136,2024-11-04,Name136,Surname136,32,M,Occidente,Nayarit,Ciudad Nay-61,None
+C100137,2024-06-10,Name137,Surname137,30,M,Bajío,Zacatecas,Ciudad Zac-130,Gold
+C100138,2024-05-13,Name138,Surname138,47,F,Centro,Tlaxcala,Ciudad Tla-55,None
+C100139,2024-01-13,Name139,Surname139,36,F,Bajío,Querétaro,Ciudad Que-122,Silver
+C100140,2025-06-18,Name140,Surname140,43,F,CDMX,CDMX,Cuauhtémoc,Silver
+C100141,2023-07-18,Name141,Surname141,21,M,CDMX,CDMX,Cuauhtémoc,Gold
+C100142,2024-10-17,Name142,Surname142,36,F,CDMX,CDMX,Iztapalapa,None
+C100143,2022-04-06,Name143,Surname143,42,F,Bajío,Zacatecas,Ciudad Zac-97,None
+C100144,2023-04-30,Name144,Surname144,35,F,Sur,Chiapas,Ciudad Chi-80,Gold
+C100145,2022-08-19,Name145,Surname145,44,F,CDMX,CDMX,Coyoacán,Silver
+C100146,2024-01-19,Name146,Surname146,29,F,CDMX,CDMX,Cuauhtémoc,None
+C100147,2025-04-09,Name147,Surname147,47,F,Norte,Tamaulipas,Ciudad Tam-87,None
+C100148,2023-06-25,Name148,Surname148,55,M,Norte,Chihuahua,Ciudad Chi-38,None
+C100149,2024-11-25,Name149,Surname149,31,F,Centro,Hidalgo,Ciudad Hid-119,Silver
+C100150,2023-06-09,Name150,Surname150,30,M,CDMX,CDMX,Cuauhtémoc,Silver
+C100151,2025-03-29,Name151,Surname151,47,M,Occidente,Nayarit,Ciudad Nay-78,None
+C100152,2025-06-20,Name152,Surname152,48,M,Occidente,Michoacán,Ciudad Mic-157,Silver
+C100153,2025-01-14,Name153,Surname153,29,M,Sur,Guerrero,Ciudad Gue-154,Silver
+C100154,2023-08-01,Name154,Surname154,30,M,Sur,Guerrero,Ciudad Gue-35,None
+C100155,2023-11-13,Name155,Surname155,31,M,Sur,Chiapas,Ciudad Chi-79,Silver
+C100156,2023-07-11,Name156,Surname156,22,F,Centro,Hidalgo,Ciudad Hid-67,Gold
+C100157,2024-10-09,Name157,Surname157,26,F,CDMX,CDMX,Coyoacán,None
+C100158,2023-10-08,Name158,Surname158,25,M,Centro,Puebla,Puebla,Gold
+C100159,2024-03-06,Name159,Surname159,27,F,Centro,Hidalgo,Ciudad Hid-87,None
+C100160,2024-11-17,Name160,Surname160,34,F,Centro,Tlaxcala,Ciudad Tla-157,None
+C100161,2025-09-25,Name161,Surname161,36,M,Centro,Estado de México,Toluca,None
+C100162,2025-09-16,Name162,Surname162,48,M,Occidente,Michoacán,Ciudad Mic-34,None
+C100163,2025-10-03,Name163,Surname163,25,F,CDMX,CDMX,Cuauhtémoc,None
+C100164,2025-06-08,Name164,Surname164,43,F,Norte,Sonora,Ciudad Son-97,None
+C100165,2022-07-09,Name165,Surname165,32,F,CDMX,CDMX,Miguel Hidalgo,Gold
+C100166,2025-06-02,Name166,Surname166,34,M,Bajío,Aguascalientes,Ciudad Agu-169,None
+C100167,2025-07-30,Name167,Surname167,40,M,Centro,Tlaxcala,Ciudad Tla-169,Silver
+C100168,2023-09-25,Name168,Surname168,24,M,Bajío,Zacatecas,Ciudad Zac-151,None
+C100169,2023-09-20,Name169,Surname169,37,M,Centro,Puebla,San Andrés Cholula,Gold
+C100170,2024-08-30,Name170,Surname170,35,M,CDMX,CDMX,Coyoacán,Silver
+C100171,2025-07-06,Name171,Surname171,38,M,Occidente,Michoacán,Ciudad Mic-71,None
+C100172,2025-10-14,Name172,Surname172,37,F,Centro,Morelos,Ciudad Mor-3,Silver
+C100173,2023-12-11,Name173,Surname173,56,F,Norte,Tamaulipas,Ciudad Tam-58,None
+C100174,2023-10-11,Name174,Surname174,28,M,Bajío,Aguascalientes,Ciudad Agu-32,Silver
+C100175,2022-11-14,Name175,Surname175,29,F,Sur,Oaxaca,Ciudad Oax-31,None
+C100176,2025-06-02,Name176,Surname176,28,M,Centro,Tlaxcala,Ciudad Tla-82,Silver
+C100177,2025-06-11,Name177,Surname177,29,M,CDMX,CDMX,Miguel Hidalgo,Silver
+C100178,2023-11-15,Name178,Surname178,28,M,CDMX,CDMX,Coyoacán,None
+C100179,2023-10-26,Name179,Surname179,45,F,Sureste,Tabasco,Ciudad Tab-43,None
+C100180,2025-10-29,Name180,Surname180,47,F,CDMX,CDMX,Iztapalapa,Gold
+C100181,2025-06-10,Name181,Surname181,29,F,Bajío,Guanajuato,Ciudad Gua-135,None
+C100182,2025-02-10,Name182,Surname182,27,M,CDMX,CDMX,Coyoacán,None
+C100183,2023-03-18,Name183,Surname183,38,F,Sur,Guerrero,Ciudad Gue-105,None
+C100184,2023-07-18,Name184,Surname184,29,M,Occidente,Michoacán,Ciudad Mic-1,None
+C100185,2025-07-15,Name185,Surname185,40,F,Centro,Tlaxcala,Ciudad Tla-61,Platinum
+C100186,2025-02-10,Name186,Surname186,36,F,Norte,Coahuila,Ciudad Coa-14,None
+C100187,2024-08-09,Name187,Surname187,20,M,CDMX,CDMX,Coyoacán,None
+C100188,2025-01-09,Name188,Surname188,48,F,CDMX,CDMX,Coyoacán,Silver
+C100189,2023-11-30,Name189,Surname189,50,F,Norte,Baja California,Ciudad Baj-180,Gold
+C100190,2022-04-23,Name190,Surname190,28,M,Bajío,Guanajuato,Ciudad Gua-6,None
+C100191,2022-01-02,Name191,Surname191,31,F,Occidente,Michoacán,Ciudad Mic-103,None
+C100192,2023-10-04,Name192,Surname192,37,M,Norte,Chihuahua,Ciudad Chi-10,Gold
+C100193,2022-08-08,Name193,Surname193,37,F,Sureste,Veracruz,Ciudad Ver-71,Silver
+C100194,2024-05-04,Name194,Surname194,40,F,Centro,Morelos,Ciudad Mor-90,None
+C100195,2025-06-02,Name195,Surname195,52,F,Norte,Chihuahua,Ciudad Chi-158,None
+C100196,2023-01-20,Name196,Surname196,32,F,CDMX,CDMX,Benito Juárez,None
+C100197,2025-02-27,Name197,Surname197,27,F,CDMX,CDMX,Iztapalapa,None
+C100198,2024-12-12,Name198,Surname198,22,M,Norte,Baja California,Ciudad Baj-149,None
+C100199,2023-12-31,Name199,Surname199,27,F,CDMX,CDMX,Coyoacán,Gold
+C100200,2022-09-04,Name200,Surname200,34,M,Bajío,Querétaro,Ciudad Que-126,None
+C100201,2024-04-15,Name201,Surname201,50,F,Norte,Sonora,Ciudad Son-188,Silver
+C100202,2022-07-22,Name202,Surname202,29,M,Centro,Estado de México,Tlalnepantla,None
+C100203,2025-04-22,Name203,Surname203,36,M,Bajío,Zacatecas,Ciudad Zac-97,Silver
+C100204,2022-05-03,Name204,Surname204,34,F,Centro,Tlaxcala,Ciudad Tla-74,Silver
+C100205,2023-02-05,Name205,Surname205,45,M,Sureste,Yucatán,Ciudad Yuc-115,None
+C100206,2024-02-06,Name206,Surname206,57,F,CDMX,CDMX,Iztapalapa,None
+C100207,2022-10-21,Name207,Surname207,29,M,Sureste,Yucatán,Ciudad Yuc-191,None
+C100208,2022-10-07,Name208,Surname208,30,M,Centro,Puebla,San Andrés Cholula,Gold
+C100209,2024-06-02,Name209,Surname209,43,F,Sureste,Tabasco,Ciudad Tab-170,Gold
+C100210,2022-07-17,Name210,Surname210,40,M,Occidente,Jalisco,Zapopan,None
+C100211,2024-09-08,Name211,Surname211,51,M,Centro,Hidalgo,Ciudad Hid-51,None
+C100212,2024-01-22,Name212,Surname212,39,F,Norte,Baja California,Ciudad Baj-192,None
+C100213,2022-05-24,Name213,Surname213,31,M,Norte,Tamaulipas,Ciudad Tam-56,Silver
+C100214,2023-09-01,Name214,Surname214,39,F,CDMX,CDMX,Coyoacán,None
+C100215,2025-05-09,Name215,Surname215,44,M,Occidente,Colima,Ciudad Col-41,None
+C100216,2025-02-21,Name216,Surname216,41,M,Centro,Puebla,Puebla,None
+C100217,2022-07-06,Name217,Surname217,39,F,CDMX,CDMX,Benito Juárez,None
+C100218,2025-09-11,Name218,Surname218,44,M,Centro,Hidalgo,Ciudad Hid-32,Silver
+C100219,2023-04-09,Name219,Surname219,45,M,Bajío,Guanajuato,Ciudad Gua-15,None
+C100220,2025-10-04,Name220,Surname220,46,M,Occidente,Jalisco,Guadalajara,Silver
+C100221,2023-10-22,Name221,Surname221,40,M,CDMX,CDMX,Benito Juárez,None
+C100222,2024-02-03,Name222,Surname222,32,F,CDMX,CDMX,Coyoacán,None
+C100223,2024-08-12,Name223,Surname223,35,M,Bajío,Guanajuato,Ciudad Gua-62,Silver
+C100224,2023-02-07,Name224,Surname224,45,F,Occidente,Michoacán,Ciudad Mic-155,Platinum
+C100225,2025-10-01,Name225,Surname225,27,F,Occidente,Michoacán,Ciudad Mic-28,Silver
+C100226,2022-05-27,Name226,Surname226,37,M,CDMX,CDMX,Benito Juárez,None
+C100227,2025-03-17,Name227,Surname227,30,F,Centro,Tlaxcala,Ciudad Tla-64,None
+C100228,2024-05-13,Name228,Surname228,34,M,Centro,Puebla,San Pedro Cholula,Gold
+C100229,2023-05-04,Name229,Surname229,46,F,Norte,Coahuila,Ciudad Coa-187,None
+C100230,2024-07-17,Name230,Surname230,36,M,Occidente,Colima,Ciudad Col-186,None
+C100231,2023-07-05,Name231,Surname231,34,F,Bajío,Querétaro,Ciudad Que-130,Gold
+C100232,2022-12-04,Name232,Surname232,22,F,CDMX,CDMX,Iztapalapa,Gold
+C100233,2024-05-21,Name233,Surname233,41,M,Centro,Puebla,Puebla,Platinum
+C100234,2023-10-03,Name234,Surname234,40,F,Occidente,Michoacán,Ciudad Mic-127,Gold
+C100235,2023-04-18,Name235,Surname235,53,F,CDMX,CDMX,Cuauhtémoc,Gold
+C100236,2022-05-31,Name236,Surname236,31,M,CDMX,CDMX,Benito Juárez,None
+C100237,2025-08-14,Name237,Surname237,36,M,Occidente,Jalisco,Tlaquepaque,None
+C100238,2022-09-20,Name238,Surname238,36,F,Occidente,Jalisco,Guadalajara,Silver
+C100239,2022-05-24,Name239,Surname239,48,F,Centro,Tlaxcala,Ciudad Tla-36,None
+C100240,2022-12-12,Name240,Surname240,33,F,Sureste,Veracruz,Ciudad Ver-114,None
+C100241,2023-09-16,Name241,Surname241,37,F,Norte,Chihuahua,Ciudad Chi-199,None
+C100242,2024-10-13,Name242,Surname242,39,F,Sureste,Tabasco,Ciudad Tab-13,None
+C100243,2024-05-30,Name243,Surname243,36,F,CDMX,CDMX,Coyoacán,Silver
+C100244,2022-01-02,Name244,Surname244,30,M,Bajío,San Luis Potosí,Ciudad San-15,None
+C100245,2024-06-15,Name245,Surname245,36,M,Norte,Tamaulipas,Ciudad Tam-89,None
+C100246,2025-08-20,Name246,Surname246,44,F,Bajío,San Luis Potosí,Ciudad San-188,None
+C100247,2022-09-11,Name247,Surname247,25,F,Occidente,Michoacán,Ciudad Mic-22,Silver
+C100248,2023-03-29,Name248,Surname248,35,M,Centro,Puebla,San Andrés Cholula,None
+C100249,2024-11-26,Name249,Surname249,28,M,CDMX,CDMX,Coyoacán,None
+C100250,2025-03-29,Name250,Surname250,45,F,Sureste,Tabasco,Ciudad Tab-191,Silver
+C100251,2024-10-11,Name251,Surname251,20,F,Bajío,San Luis Potosí,Ciudad San-74,None
+C100252,2022-01-09,Name252,Surname252,29,M,CDMX,CDMX,Benito Juárez,None
+C100253,2025-06-10,Name253,Surname253,37,M,Norte,Tamaulipas,Ciudad Tam-25,None
+C100254,2025-01-27,Name254,Surname254,48,M,Occidente,Nayarit,Ciudad Nay-101,None
+C100255,2024-03-26,Name255,Surname255,33,M,Norte,Tamaulipas,Ciudad Tam-176,Gold
+C100256,2022-07-27,Name256,Surname256,29,M,CDMX,CDMX,Iztapalapa,None
+C100257,2025-02-28,Name257,Surname257,51,M,Sureste,Yucatán,Ciudad Yuc-171,Silver
+C100258,2023-02-08,Name258,Surname258,21,F,CDMX,CDMX,Cuauhtémoc,None
+C100259,2022-06-01,Name259,Surname259,18,M,Norte,Coahuila,Ciudad Coa-117,None
+C100260,2022-02-23,Name260,Surname260,38,F,Occidente,Michoacán,Ciudad Mic-166,Silver
+C100261,2025-02-17,Name261,Surname261,29,F,Bajío,Aguascalientes,Ciudad Agu-41,None
+C100262,2023-09-20,Name262,Surname262,25,M,Occidente,Michoacán,Ciudad Mic-173,None
+C100263,2023-08-10,Name263,Surname263,40,F,CDMX,CDMX,Iztapalapa,None
+C100264,2022-04-14,Name264,Surname264,36,M,CDMX,CDMX,Iztapalapa,None
+C100265,2022-09-11,Name265,Surname265,29,F,CDMX,CDMX,Benito Juárez,Silver
+C100266,2025-06-04,Name266,Surname266,22,M,Occidente,Jalisco,Zapopan,None
+C100267,2025-02-09,Name267,Surname267,42,F,Centro,Hidalgo,Ciudad Hid-88,Gold
+C100268,2023-05-25,Name268,Surname268,40,F,Norte,Sonora,Ciudad Son-168,Silver
+C100269,2022-04-09,Name269,Surname269,33,M,Occidente,Colima,Ciudad Col-110,None
+C100270,2022-06-02,Name270,Surname270,51,M,Occidente,Michoacán,Ciudad Mic-120,None
+C100271,2024-07-02,Name271,Surname271,24,F,CDMX,CDMX,Miguel Hidalgo,None
+C100272,2024-05-27,Name272,Surname272,20,F,CDMX,CDMX,Coyoacán,Silver
+C100273,2022-12-04,Name273,Surname273,28,M,Norte,Coahuila,Ciudad Coa-97,None
+C100274,2024-04-01,Name274,Surname274,34,F,Occidente,Jalisco,Zapopan,Gold
+C100275,2025-04-01,Name275,Surname275,36,M,Centro,Tlaxcala,Ciudad Tla-145,None
+C100276,2024-08-14,Name276,Surname276,32,F,Centro,Hidalgo,Ciudad Hid-57,Gold
+C100277,2022-06-10,Name277,Surname277,37,M,CDMX,CDMX,Benito Juárez,None
+C100278,2024-03-11,Name278,Surname278,23,F,Norte,Tamaulipas,Ciudad Tam-130,Gold
+C100279,2023-02-02,Name279,Surname279,47,M,Occidente,Jalisco,Tlaquepaque,None
+C100280,2025-07-24,Name280,Surname280,33,M,Centro,Tlaxcala,Ciudad Tla-96,None
+C100281,2024-03-26,Name281,Surname281,44,M,Sur,Guerrero,Ciudad Gue-121,None
+C100282,2025-03-04,Name282,Surname282,37,M,Bajío,Zacatecas,Ciudad Zac-62,None
+C100283,2025-05-03,Name283,Surname283,38,F,Centro,Tlaxcala,Ciudad Tla-137,Platinum
+C100284,2023-02-05,Name284,Surname284,39,M,Bajío,Guanajuato,Ciudad Gua-68,None
+C100285,2023-10-02,Name285,Surname285,38,F,CDMX,CDMX,Cuauhtémoc,None
+C100286,2024-11-22,Name286,Surname286,40,M,Sureste,Yucatán,Ciudad Yuc-81,Silver
+C100287,2023-11-19,Name287,Surname287,46,M,Centro,Tlaxcala,Ciudad Tla-17,None
+C100288,2023-04-05,Name288,Surname288,36,M,Sur,Chiapas,Ciudad Chi-117,None
+C100289,2024-08-12,Name289,Surname289,40,M,Sureste,Quintana Roo,Ciudad Qui-50,Silver
+C100290,2023-04-15,Name290,Surname290,33,M,Sur,Oaxaca,Ciudad Oax-112,None
+C100291,2025-10-30,Name291,Surname291,47,M,CDMX,CDMX,Iztapalapa,Gold
+C100292,2024-11-11,Name292,Surname292,28,F,CDMX,CDMX,Benito Juárez,None
+C100293,2024-01-20,Name293,Surname293,50,M,Occidente,Nayarit,Ciudad Nay-94,None
+C100294,2022-02-07,Name294,Surname294,34,F,CDMX,CDMX,Iztapalapa,Silver
+C100295,2022-08-18,Name295,Surname295,21,F,Bajío,Aguascalientes,Ciudad Agu-168,Silver
+C100296,2025-10-20,Name296,Surname296,35,M,CDMX,CDMX,Cuauhtémoc,None
+C100297,2023-07-17,Name297,Surname297,28,M,Occidente,Michoacán,Ciudad Mic-186,Silver
+C100298,2023-03-14,Name298,Surname298,42,F,CDMX,CDMX,Miguel Hidalgo,None
+C100299,2025-07-30,Name299,Surname299,28,F,CDMX,CDMX,Coyoacán,None
+C100300,2022-01-27,Name300,Surname300,30,F,Centro,Morelos,Ciudad Mor-85,Gold
+C100301,2022-08-14,Name301,Surname301,18,M,CDMX,CDMX,Cuauhtémoc,None
+C100302,2025-07-24,Name302,Surname302,30,F,Bajío,Guanajuato,Ciudad Gua-149,None
+C100303,2024-03-08,Name303,Surname303,18,F,CDMX,CDMX,Cuauhtémoc,Gold
+C100304,2022-10-11,Name304,Surname304,20,F,Occidente,Jalisco,Guadalajara,Platinum
+C100305,2024-05-28,Name305,Surname305,41,F,Occidente,Jalisco,Tlaquepaque,None
+C100306,2024-08-17,Name306,Surname306,41,M,Sur,Chiapas,Ciudad Chi-146,None
+C100307,2023-03-29,Name307,Surname307,38,M,Centro,Estado de México,Toluca,Silver
+C100308,2024-10-16,Name308,Surname308,25,F,CDMX,CDMX,Miguel Hidalgo,Gold
+C100309,2024-03-26,Name309,Surname309,34,F,Bajío,Querétaro,Ciudad Que-183,Gold
+C100310,2023-10-21,Name310,Surname310,34,M,Bajío,Aguascalientes,Ciudad Agu-157,None
+C100311,2023-07-01,Name311,Surname311,24,M,Centro,Hidalgo,Ciudad Hid-152,None
+C100312,2025-04-30,Name312,Surname312,48,M,Bajío,Querétaro,Ciudad Que-74,None
+C100313,2024-12-08,Name313,Surname313,42,M,Centro,Morelos,Ciudad Mor-109,Silver
+C100314,2022-01-17,Name314,Surname314,32,F,Norte,Nuevo León,Apodaca,Silver
+C100315,2025-04-10,Name315,Surname315,34,F,Centro,Estado de México,Tlalnepantla,Silver
+C100316,2025-05-28,Name316,Surname316,36,M,Norte,Tamaulipas,Ciudad Tam-145,Platinum
+C100317,2022-06-07,Name317,Surname317,18,M,Sureste,Quintana Roo,Ciudad Qui-18,None
+C100318,2023-04-22,Name318,Surname318,32,M,Sureste,Campeche,Ciudad Cam-42,None
+C100319,2024-12-05,Name319,Surname319,28,M,Occidente,Jalisco,Tlaquepaque,None
+C100320,2025-10-28,Name320,Surname320,25,F,CDMX,CDMX,Iztapalapa,None
+C100321,2023-06-02,Name321,Surname321,31,F,Centro,Hidalgo,Ciudad Hid-101,None
+C100322,2022-04-09,Name322,Surname322,50,F,CDMX,CDMX,Benito Juárez,None
+C100323,2024-11-26,Name323,Surname323,40,M,CDMX,CDMX,Miguel Hidalgo,Silver
+C100324,2022-10-07,Name324,Surname324,29,F,Sureste,Veracruz,Ciudad Ver-45,Gold
+C100325,2025-10-04,Name325,Surname325,39,F,Occidente,Jalisco,Zapopan,None
+C100326,2023-05-12,Name326,Surname326,47,F,CDMX,CDMX,Cuauhtémoc,None
+C100327,2022-10-29,Name327,Surname327,42,M,Centro,Morelos,Ciudad Mor-82,None
+C100328,2022-06-30,Name328,Surname328,35,M,Sureste,Campeche,Ciudad Cam-17,Silver
+C100329,2023-08-30,Name329,Surname329,28,M,Norte,Sonora,Ciudad Son-73,Silver
+C100330,2025-01-27,Name330,Surname330,40,M,CDMX,CDMX,Coyoacán,Silver
+C100331,2023-12-01,Name331,Surname331,38,M,CDMX,CDMX,Benito Juárez,None
+C100332,2024-09-19,Name332,Surname332,42,M,CDMX,CDMX,Miguel Hidalgo,None
+C100333,2025-02-13,Name333,Surname333,40,F,Norte,Baja California,Ciudad Baj-14,None
+C100334,2022-07-10,Name334,Surname334,43,F,Sureste,Campeche,Ciudad Cam-177,Silver
+C100335,2022-09-10,Name335,Surname335,29,M,Centro,Tlaxcala,Ciudad Tla-157,Gold
+C100336,2024-09-07,Name336,Surname336,46,M,CDMX,CDMX,Benito Juárez,Gold
+C100337,2024-07-16,Name337,Surname337,36,F,Centro,Morelos,Ciudad Mor-132,None
+C100338,2025-03-30,Name338,Surname338,53,F,Centro,Hidalgo,Ciudad Hid-82,Silver
+C100339,2025-07-03,Name339,Surname339,28,F,Bajío,Guanajuato,Ciudad Gua-148,Gold
+C100340,2025-09-08,Name340,Surname340,50,X,Occidente,Colima,Ciudad Col-120,None
+C100341,2022-05-08,Name341,Surname341,36,F,Centro,Morelos,Ciudad Mor-120,None
+C100342,2022-01-18,Name342,Surname342,28,F,Centro,Hidalgo,Ciudad Hid-47,Gold
+C100343,2023-07-20,Name343,Surname343,30,M,Occidente,Jalisco,Guadalajara,None
+C100344,2023-07-24,Name344,Surname344,31,M,CDMX,CDMX,Cuauhtémoc,Gold
+C100345,2025-09-08,Name345,Surname345,38,M,Sur,Guerrero,Ciudad Gue-107,Platinum
+C100346,2023-11-17,Name346,Surname346,39,M,Norte,Baja California,Ciudad Baj-108,Silver
+C100347,2023-09-18,Name347,Surname347,29,M,Occidente,Nayarit,Ciudad Nay-9,Gold
+C100348,2025-08-04,Name348,Surname348,34,F,Norte,Coahuila,Ciudad Coa-79,Silver
+C100349,2024-05-03,Name349,Surname349,53,F,Norte,Baja California,Ciudad Baj-155,Silver
+C100350,2024-08-19,Name350,Surname350,50,F,CDMX,CDMX,Miguel Hidalgo,None
+C100351,2022-06-04,Name351,Surname351,38,M,CDMX,CDMX,Coyoacán,None
+C100352,2023-05-05,Name352,Surname352,34,F,Centro,Tlaxcala,Ciudad Tla-15,None
+C100353,2024-02-24,Name353,Surname353,35,F,Centro,Hidalgo,Ciudad Hid-19,Silver
+C100354,2025-02-01,Name354,Surname354,40,M,Norte,Chihuahua,Ciudad Chi-90,None
+C100355,2022-09-03,Name355,Surname355,25,F,CDMX,CDMX,Coyoacán,None
+C100356,2025-04-14,Name356,Surname356,32,M,Sureste,Tabasco,Ciudad Tab-180,None
+C100357,2024-11-28,Name357,Surname357,19,M,Centro,Tlaxcala,Ciudad Tla-26,Silver
+C100358,2024-01-29,Name358,Surname358,38,F,Centro,Hidalgo,Ciudad Hid-154,Platinum
+C100359,2023-06-22,Name359,Surname359,40,M,Sur,Oaxaca,Ciudad Oax-154,Platinum
+C100360,2024-07-09,Name360,Surname360,30,M,Sur,Chiapas,Ciudad Chi-174,None
+C100361,2023-02-12,Name361,Surname361,48,F,Occidente,Michoacán,Ciudad Mic-92,Gold
+C100362,2023-06-09,Name362,Surname362,23,F,Norte,Tamaulipas,Ciudad Tam-177,Silver
+C100363,2024-04-07,Name363,Surname363,21,M,Norte,Coahuila,Ciudad Coa-82,None
+C100364,2024-06-21,Name364,Surname364,36,M,Bajío,Guanajuato,Ciudad Gua-181,Silver
+C100365,2022-02-05,Name365,Surname365,43,M,Occidente,Nayarit,Ciudad Nay-131,None
+C100366,2023-11-16,Name366,Surname366,49,F,Norte,Nuevo León,Guadalupe,Gold
+C100367,2022-01-20,Name367,Surname367,30,M,Bajío,Guanajuato,Ciudad Gua-194,None
+C100368,2022-11-17,Name368,Surname368,44,M,Norte,Nuevo León,Apodaca,None
+C100369,2023-05-27,Name369,Surname369,34,F,CDMX,CDMX,Miguel Hidalgo,Silver
+C100370,2023-02-04,Name370,Surname370,32,F,Centro,Estado de México,Tlalnepantla,None
+C100371,2023-10-16,Name371,Surname371,42,M,Norte,Baja California,Ciudad Baj-42,None
+C100372,2024-08-29,Name372,Surname372,40,F,Bajío,Guanajuato,Ciudad Gua-19,Silver
+C100373,2023-04-16,Name373,Surname373,20,F,Occidente,Nayarit,Ciudad Nay-17,None
+C100374,2025-03-12,Name374,Surname374,47,M,Sureste,Quintana Roo,Ciudad Qui-161,Silver
+C100375,2025-01-20,Name375,Surname375,46,M,Bajío,San Luis Potosí,Ciudad San-76,None
+C100376,2025-10-09,Name376,Surname376,28,F,Centro,Tlaxcala,Ciudad Tla-177,Silver
+C100377,2024-04-13,Name377,Surname377,38,M,CDMX,CDMX,Iztapalapa,Silver
+C100378,2023-12-28,Name378,Surname378,38,F,Centro,Estado de México,Tlalnepantla,None
+C100379,2024-05-03,Name379,Surname379,36,M,Sur,Guerrero,Ciudad Gue-184,Silver
+C100380,2022-02-20,Name380,Surname380,29,M,Occidente,Michoacán,Ciudad Mic-63,Silver
+C100381,2023-07-29,Name381,Surname381,28,M,Bajío,San Luis Potosí,Ciudad San-131,Silver
+C100382,2025-04-28,Name382,Surname382,34,M,Norte,Chihuahua,Ciudad Chi-107,Silver
+C100383,2025-02-22,Name383,Surname383,45,M,Occidente,Michoacán,Ciudad Mic-49,Gold
+C100384,2022-05-30,Name384,Surname384,39,M,CDMX,CDMX,Cuauhtémoc,None
+C100385,2022-11-10,Name385,Surname385,31,F,CDMX,CDMX,Cuauhtémoc,None
+C100386,2023-07-24,Name386,Surname386,41,X,Centro,Estado de México,Toluca,Gold
+C100387,2025-09-27,Name387,Surname387,18,F,Centro,Morelos,Ciudad Mor-55,None
+C100388,2022-11-01,Name388,Surname388,44,F,CDMX,CDMX,Benito Juárez,None
+C100389,2023-11-13,Name389,Surname389,18,M,Sureste,Veracruz,Ciudad Ver-154,None
+C100390,2024-04-17,Name390,Surname390,31,F,Norte,Tamaulipas,Ciudad Tam-99,None
+C100391,2024-12-13,Name391,Surname391,24,M,Occidente,Jalisco,Zapopan,None
+C100392,2024-09-29,Name392,Surname392,22,F,Centro,Puebla,Puebla,Platinum
+C100393,2023-03-20,Name393,Surname393,44,X,Sur,Guerrero,Ciudad Gue-52,None
+C100394,2023-09-05,Name394,Surname394,30,F,Norte,Coahuila,Ciudad Coa-100,None
+C100395,2024-09-19,Name395,Surname395,37,X,Centro,Puebla,San Pedro Cholula,Platinum
+C100396,2022-09-21,Name396,Surname396,34,F,CDMX,CDMX,Benito Juárez,Platinum
+C100397,2024-12-12,Name397,Surname397,38,M,Norte,Nuevo León,Monterrey,None
+C100398,2024-09-30,Name398,Surname398,35,M,Bajío,Querétaro,Ciudad Que-117,None
+C100399,2022-01-05,Name399,Surname399,22,F,Occidente,Michoacán,Ciudad Mic-118,Gold
+C100400,2025-01-31,Name400,Surname400,43,M,Centro,Hidalgo,Ciudad Hid-7,Silver
+C100401,2025-05-04,Name401,Surname401,30,F,Occidente,Michoacán,Ciudad Mic-46,Silver
+C100402,2024-02-13,Name402,Surname402,20,X,Bajío,San Luis Potosí,Ciudad San-46,Gold
+C100403,2024-05-26,Name403,Surname403,30,M,Centro,Morelos,Ciudad Mor-100,Silver
+C100404,2024-09-18,Name404,Surname404,48,F,Bajío,Aguascalientes,Ciudad Agu-144,None
+C100405,2024-06-02,Name405,Surname405,42,F,CDMX,CDMX,Iztapalapa,Silver
+C100406,2025-10-05,Name406,Surname406,31,F,CDMX,CDMX,Coyoacán,None
+C100407,2022-02-16,Name407,Surname407,31,F,Centro,Morelos,Ciudad Mor-152,Silver
+C100408,2024-05-16,Name408,Surname408,31,F,Centro,Tlaxcala,Ciudad Tla-189,Silver
+C100409,2024-04-02,Name409,Surname409,53,F,Centro,Puebla,San Pedro Cholula,None
+C100410,2024-07-24,Name410,Surname410,37,F,Occidente,Nayarit,Ciudad Nay-54,None
+C100411,2023-10-18,Name411,Surname411,38,M,Occidente,Jalisco,Tlajomulco,None
+C100412,2022-09-26,Name412,Surname412,43,M,CDMX,CDMX,Coyoacán,None
+C100413,2023-01-05,Name413,Surname413,36,F,Norte,Nuevo León,Guadalupe,Silver
+C100414,2023-09-28,Name414,Surname414,32,M,Norte,Coahuila,Ciudad Coa-62,None
+C100415,2025-02-03,Name415,Surname415,32,F,Occidente,Nayarit,Ciudad Nay-129,Silver
+C100416,2023-10-19,Name416,Surname416,33,F,CDMX,CDMX,Coyoacán,None
+C100417,2022-04-30,Name417,Surname417,34,M,Centro,Hidalgo,Ciudad Hid-49,Silver
+C100418,2024-04-10,Name418,Surname418,41,F,CDMX,CDMX,Iztapalapa,Gold
+C100419,2024-12-17,Name419,Surname419,34,F,Centro,Morelos,Ciudad Mor-25,Silver
+C100420,2025-10-01,Name420,Surname420,41,F,Sur,Chiapas,Ciudad Chi-10,None
+C100421,2024-01-11,Name421,Surname421,33,M,Sur,Oaxaca,Ciudad Oax-118,Platinum
+C100422,2022-04-27,Name422,Surname422,35,M,Centro,Puebla,Puebla,None
+C100423,2024-03-01,Name423,Surname423,18,M,Centro,Tlaxcala,Ciudad Tla-144,None
+C100424,2025-02-24,Name424,Surname424,42,F,Occidente,Jalisco,Guadalajara,None
+C100425,2024-10-09,Name425,Surname425,37,M,Centro,Puebla,San Andrés Cholula,None
+C100426,2024-12-17,Name426,Surname426,43,F,CDMX,CDMX,Coyoacán,Platinum
+C100427,2023-09-26,Name427,Surname427,18,M,CDMX,CDMX,Benito Juárez,None
+C100428,2023-05-28,Name428,Surname428,53,M,CDMX,CDMX,Iztapalapa,Silver
+C100429,2024-03-12,Name429,Surname429,33,F,CDMX,CDMX,Cuauhtémoc,Silver
+C100430,2025-01-24,Name430,Surname430,44,F,Occidente,Jalisco,Tlajomulco,None
+C100431,2025-02-15,Name431,Surname431,25,M,Centro,Tlaxcala,Ciudad Tla-186,Silver
+C100432,2023-07-14,Name432,Surname432,40,M,CDMX,CDMX,Cuauhtémoc,None
+C100433,2023-05-03,Name433,Surname433,25,M,Occidente,Nayarit,Ciudad Nay-157,None
+C100434,2025-06-14,Name434,Surname434,28,F,CDMX,CDMX,Iztapalapa,None
+C100435,2024-06-15,Name435,Surname435,51,F,Centro,Hidalgo,Ciudad Hid-92,Gold
+C100436,2025-07-19,Name436,Surname436,32,M,Norte,Baja California,Ciudad Baj-134,Platinum
+C100437,2025-04-27,Name437,Surname437,36,M,Sureste,Campeche,Ciudad Cam-144,None
+C100438,2023-12-05,Name438,Surname438,42,M,Centro,Tlaxcala,Ciudad Tla-148,None
+C100439,2023-08-04,Name439,Surname439,38,F,Sureste,Campeche,Ciudad Cam-80,Silver
+C100440,2024-02-29,Name440,Surname440,35,X,Sureste,Veracruz,Ciudad Ver-71,None
+C100441,2024-05-10,Name441,Surname441,37,M,CDMX,CDMX,Benito Juárez,Gold
+C100442,2022-09-04,Name442,Surname442,56,F,CDMX,CDMX,Miguel Hidalgo,Silver
+C100443,2025-01-04,Name443,Surname443,33,M,Bajío,San Luis Potosí,Ciudad San-78,None
+C100444,2022-06-03,Name444,Surname444,36,M,Sur,Oaxaca,Ciudad Oax-43,Gold
+C100445,2024-09-23,Name445,Surname445,43,F,Centro,Puebla,San Andrés Cholula,None
+C100446,2025-01-14,Name446,Surname446,44,F,Occidente,Nayarit,Ciudad Nay-154,Gold
+C100447,2023-11-28,Name447,Surname447,45,F,CDMX,CDMX,Cuauhtémoc,Gold
+C100448,2025-08-01,Name448,Surname448,40,F,Occidente,Michoacán,Ciudad Mic-90,None
+C100449,2025-05-28,Name449,Surname449,24,M,Occidente,Colima,Ciudad Col-78,None
+C100450,2024-12-28,Name450,Surname450,49,F,Centro,Puebla,Puebla,Platinum
+C100451,2024-12-06,Name451,Surname451,24,M,Bajío,Querétaro,Ciudad Que-199,Gold
+C100452,2024-10-05,Name452,Surname452,37,F,Sur,Chiapas,Ciudad Chi-161,None
+C100453,2022-04-04,Name453,Surname453,27,M,Centro,Tlaxcala,Ciudad Tla-26,Gold
+C100454,2024-08-15,Name454,Surname454,33,F,Sureste,Campeche,Ciudad Cam-121,None
+C100455,2024-10-08,Name455,Surname455,37,M,CDMX,CDMX,Benito Juárez,None
+C100456,2023-03-29,Name456,Surname456,37,M,CDMX,CDMX,Miguel Hidalgo,Gold
+C100457,2025-05-12,Name457,Surname457,38,F,Bajío,Aguascalientes,Ciudad Agu-45,None
+C100458,2024-06-30,Name458,Surname458,49,M,CDMX,CDMX,Iztapalapa,Gold
+C100459,2022-08-06,Name459,Surname459,38,F,Norte,Coahuila,Ciudad Coa-63,None
+C100460,2023-04-19,Name460,Surname460,32,M,CDMX,CDMX,Miguel Hidalgo,Silver
+C100461,2023-03-08,Name461,Surname461,43,M,Norte,Sonora,Ciudad Son-195,None
+C100462,2022-12-07,Name462,Surname462,45,M,Sur,Chiapas,Ciudad Chi-180,None
+C100463,2023-07-05,Name463,Surname463,23,M,Sureste,Campeche,Ciudad Cam-68,Silver
+C100464,2025-08-05,Name464,Surname464,39,F,Centro,Puebla,Puebla,None
+C100465,2025-07-01,Name465,Surname465,40,M,Centro,Puebla,San Andrés Cholula,None
+C100466,2022-12-23,Name466,Surname466,31,F,CDMX,CDMX,Iztapalapa,None
+C100467,2022-01-23,Name467,Surname467,46,F,Centro,Estado de México,Tlalnepantla,None
+C100468,2023-06-06,Name468,Surname468,33,M,Sur,Chiapas,Ciudad Chi-154,Gold
+C100469,2025-01-28,Name469,Surname469,35,F,Norte,Tamaulipas,Ciudad Tam-2,None
+C100470,2024-03-12,Name470,Surname470,32,F,Norte,Baja California,Ciudad Baj-142,Silver
+C100471,2025-04-18,Name471,Surname471,34,F,Sureste,Tabasco,Ciudad Tab-108,None
+C100472,2025-05-31,Name472,Surname472,24,M,CDMX,CDMX,Benito Juárez,None
+C100473,2024-02-01,Name473,Surname473,21,M,CDMX,CDMX,Benito Juárez,None
+C100474,2023-03-18,Name474,Surname474,48,F,Centro,Tlaxcala,Ciudad Tla-30,None
+C100475,2024-02-08,Name475,Surname475,26,F,CDMX,CDMX,Coyoacán,None
+C100476,2024-10-12,Name476,Surname476,25,F,CDMX,CDMX,Coyoacán,Silver
+C100477,2025-09-10,Name477,Surname477,18,M,CDMX,CDMX,Miguel Hidalgo,Gold
+C100478,2023-05-31,Name478,Surname478,28,F,CDMX,CDMX,Miguel Hidalgo,None
+C100479,2024-11-05,Name479,Surname479,22,M,Bajío,Querétaro,Ciudad Que-49,None
+C100480,2024-03-02,Name480,Surname480,49,F,Occidente,Michoacán,Ciudad Mic-140,None
+C100481,2022-12-02,Name481,Surname481,43,M,Centro,Estado de México,Ecatepec,None
+C100482,2022-09-15,Name482,Surname482,28,F,CDMX,CDMX,Cuauhtémoc,None
+C100483,2023-05-12,Name483,Surname483,54,M,Centro,Hidalgo,Ciudad Hid-44,None
+C100484,2024-06-14,Name484,Surname484,43,M,CDMX,CDMX,Miguel Hidalgo,None
+C100485,2022-06-09,Name485,Surname485,31,F,Centro,Puebla,San Pedro Cholula,None
+C100486,2024-05-01,Name486,Surname486,18,M,CDMX,CDMX,Cuauhtémoc,None
+C100487,2023-11-21,Name487,Surname487,55,M,CDMX,CDMX,Iztapalapa,None
+C100488,2023-01-15,Name488,Surname488,21,M,Centro,Puebla,Puebla,None
+C100489,2024-08-14,Name489,Surname489,19,F,Norte,Baja California,Ciudad Baj-161,None
+C100490,2023-11-22,Name490,Surname490,43,F,Centro,Tlaxcala,Ciudad Tla-13,None
+C100491,2025-07-15,Name491,Surname491,56,M,CDMX,CDMX,Coyoacán,None
+C100492,2025-04-06,Name492,Surname492,46,F,CDMX,CDMX,Benito Juárez,None
+C100493,2024-12-02,Name493,Surname493,39,F,Norte,Tamaulipas,Ciudad Tam-78,None
+C100494,2022-10-12,Name494,Surname494,39,M,CDMX,CDMX,Coyoacán,None
+C100495,2023-02-01,Name495,Surname495,42,F,Centro,Estado de México,Toluca,None
+C100496,2022-01-12,Name496,Surname496,41,F,Bajío,Querétaro,Ciudad Que-126,None
+C100497,2025-08-18,Name497,Surname497,37,F,Sur,Chiapas,Ciudad Chi-98,None
+C100498,2025-06-30,Name498,Surname498,35,M,Centro,Hidalgo,Ciudad Hid-26,Silver
+C100499,2023-05-14,Name499,Surname499,33,F,Occidente,Jalisco,Tlajomulco,None
+C100500,2024-01-24,Name500,Surname500,27,F,Norte,Tamaulipas,Ciudad Tam-149,None
+C100501,2022-02-04,Name501,Surname501,31,M,Norte,Coahuila,Ciudad Coa-156,Gold
+C100502,2023-12-28,Name502,Surname502,19,M,Centro,Estado de México,Toluca,None
+C100503,2024-04-28,Name503,Surname503,33,M,Norte,Baja California,Ciudad Baj-48,None
+C100504,2022-03-31,Name504,Surname504,25,M,CDMX,CDMX,Iztapalapa,Gold
+C100505,2024-02-15,Name505,Surname505,24,F,Occidente,Jalisco,Tlajomulco,Gold
+C100506,2023-08-28,Name506,Surname506,36,M,Bajío,Zacatecas,Ciudad Zac-168,None
+C100507,2024-08-27,Name507,Surname507,47,M,Centro,Estado de México,Ecatepec,None
+C100508,2024-10-18,Name508,Surname508,42,F,Centro,Hidalgo,Ciudad Hid-66,None
+C100509,2023-02-22,Name509,Surname509,20,M,CDMX,CDMX,Coyoacán,None
+C100510,2022-04-25,Name510,Surname510,25,F,Sureste,Tabasco,Ciudad Tab-87,Silver
+C100511,2023-09-09,Name511,Surname511,42,M,Norte,Tamaulipas,Ciudad Tam-79,None
+C100512,2025-05-04,Name512,Surname512,25,M,Sur,Chiapas,Ciudad Chi-23,None
+C100513,2024-04-05,Name513,Surname513,32,M,Bajío,Zacatecas,Ciudad Zac-81,Gold
+C100514,2025-01-03,Name514,Surname514,39,M,Bajío,Zacatecas,Ciudad Zac-48,Platinum
+C100515,2023-02-17,Name515,Surname515,25,M,Bajío,Zacatecas,Ciudad Zac-124,None
+C100516,2025-10-31,Name516,Surname516,35,F,Norte,Nuevo León,Apodaca,Silver
+C100517,2023-12-30,Name517,Surname517,22,F,Norte,Tamaulipas,Ciudad Tam-130,None
+C100518,2025-07-24,Name518,Surname518,29,M,CDMX,CDMX,Benito Juárez,Gold
+C100519,2024-10-17,Name519,Surname519,37,F,Centro,Tlaxcala,Ciudad Tla-84,None
+C100520,2024-01-31,Name520,Surname520,20,F,Sur,Oaxaca,Ciudad Oax-20,None
+C100521,2023-11-07,Name521,Surname521,38,F,Occidente,Michoacán,Ciudad Mic-187,None
+C100522,2023-04-02,Name522,Surname522,34,M,Centro,Puebla,San Andrés Cholula,None
+C100523,2024-07-08,Name523,Surname523,39,M,CDMX,CDMX,Benito Juárez,None
+C100524,2022-07-11,Name524,Surname524,36,M,Centro,Morelos,Ciudad Mor-46,Silver
+C100525,2024-01-09,Name525,Surname525,46,F,Bajío,Querétaro,Ciudad Que-131,Silver
+C100526,2025-01-27,Name526,Surname526,35,F,CDMX,CDMX,Iztapalapa,None
+C100527,2024-09-04,Name527,Surname527,30,M,Sur,Chiapas,Ciudad Chi-183,None
+C100528,2024-10-05,Name528,Surname528,35,M,CDMX,CDMX,Miguel Hidalgo,None
+C100529,2022-04-06,Name529,Surname529,39,F,CDMX,CDMX,Cuauhtémoc,Gold
+C100530,2023-10-25,Name530,Surname530,34,F,CDMX,CDMX,Coyoacán,Gold
+C100531,2025-04-28,Name531,Surname531,34,X,Sureste,Yucatán,Ciudad Yuc-12,Platinum
+C100532,2022-02-06,Name532,Surname532,28,F,Centro,Hidalgo,Ciudad Hid-40,Gold
+C100533,2025-10-24,Name533,Surname533,28,M,Norte,Baja California,Ciudad Baj-66,None
+C100534,2022-10-06,Name534,Surname534,21,F,Centro,Morelos,Ciudad Mor-100,None
+C100535,2022-08-05,Name535,Surname535,50,F,Centro,Estado de México,Tlalnepantla,Silver
+C100536,2024-05-16,Name536,Surname536,23,M,CDMX,CDMX,Benito Juárez,Gold
+C100537,2024-05-22,Name537,Surname537,28,F,CDMX,CDMX,Coyoacán,None
+C100538,2025-07-20,Name538,Surname538,28,F,CDMX,CDMX,Benito Juárez,None
+C100539,2022-03-03,Name539,Surname539,42,M,Norte,Sonora,Ciudad Son-78,Gold
+C100540,2023-08-19,Name540,Surname540,31,F,CDMX,CDMX,Miguel Hidalgo,None
+C100541,2023-12-30,Name541,Surname541,45,F,Centro,Estado de México,Ecatepec,None
+C100542,2025-09-27,Name542,Surname542,28,F,CDMX,CDMX,Cuauhtémoc,Silver
+C100543,2023-02-01,Name543,Surname543,37,M,Bajío,Querétaro,Ciudad Que-16,None
+C100544,2023-11-30,Name544,Surname544,26,M,Centro,Puebla,San Andrés Cholula,None
+C100545,2024-11-08,Name545,Surname545,53,F,Centro,Estado de México,Toluca,Silver
+C100546,2022-06-26,Name546,Surname546,23,M,Norte,Baja California,Ciudad Baj-83,Silver
+C100547,2023-01-31,Name547,Surname547,37,F,CDMX,CDMX,Coyoacán,Platinum
+C100548,2023-03-21,Name548,Surname548,40,F,Sur,Guerrero,Ciudad Gue-162,None
+C100549,2025-06-10,Name549,Surname549,38,M,CDMX,CDMX,Iztapalapa,None
+C100550,2022-03-17,Name550,Surname550,32,F,Norte,Tamaulipas,Ciudad Tam-44,Silver
+C100551,2022-09-22,Name551,Surname551,33,F,Occidente,Nayarit,Ciudad Nay-134,None
+C100552,2023-03-31,Name552,Surname552,34,M,CDMX,CDMX,Iztapalapa,None
+C100553,2023-12-19,Name553,Surname553,33,F,CDMX,CDMX,Miguel Hidalgo,Silver
+C100554,2024-01-05,Name554,Surname554,43,F,Norte,Chihuahua,Ciudad Chi-192,None
+C100555,2024-04-30,Name555,Surname555,54,F,Norte,Coahuila,Ciudad Coa-100,None
+C100556,2025-10-22,Name556,Surname556,29,F,CDMX,CDMX,Iztapalapa,None
+C100557,2022-05-24,Name557,Surname557,22,M,Occidente,Colima,Ciudad Col-22,None
+C100558,2024-06-03,Name558,Surname558,33,F,Centro,Tlaxcala,Ciudad Tla-18,None
+C100559,2024-12-28,Name559,Surname559,57,F,Norte,Baja California,Ciudad Baj-12,None
+C100560,2025-01-27,Name560,Surname560,27,F,Bajío,Guanajuato,Ciudad Gua-180,Silver
+C100561,2023-01-31,Name561,Surname561,49,F,Sur,Chiapas,Ciudad Chi-123,Gold
+C100562,2024-11-14,Name562,Surname562,49,M,Sureste,Yucatán,Ciudad Yuc-117,None
+C100563,2024-08-05,Name563,Surname563,29,F,Bajío,San Luis Potosí,Ciudad San-51,None
+C100564,2024-06-09,Name564,Surname564,39,M,Bajío,Guanajuato,Ciudad Gua-71,None
+C100565,2025-03-20,Name565,Surname565,49,M,Norte,Nuevo León,San Pedro,None
+C100566,2025-03-13,Name566,Surname566,31,M,Bajío,Aguascalientes,Ciudad Agu-48,Silver
+C100567,2023-07-23,Name567,Surname567,32,F,Occidente,Colima,Ciudad Col-19,Silver
+C100568,2024-11-28,Name568,Surname568,29,F,CDMX,CDMX,Benito Juárez,Silver
+C100569,2022-04-19,Name569,Surname569,25,F,Occidente,Michoacán,Ciudad Mic-6,None
+C100570,2024-12-01,Name570,Surname570,28,F,Centro,Puebla,San Pedro Cholula,None
+C100571,2025-04-24,Name571,Surname571,23,F,Norte,Coahuila,Ciudad Coa-84,None
+C100572,2024-07-23,Name572,Surname572,34,F,Centro,Morelos,Ciudad Mor-155,None
+C100573,2023-02-02,Name573,Surname573,27,F,Norte,Tamaulipas,Ciudad Tam-53,Silver
+C100574,2025-05-31,Name574,Surname574,36,M,Centro,Puebla,San Pedro Cholula,Platinum
+C100575,2023-09-26,Name575,Surname575,20,M,Sureste,Veracruz,Ciudad Ver-107,None
+C100576,2025-03-02,Name576,Surname576,37,F,Occidente,Colima,Ciudad Col-101,Silver
+C100577,2025-04-01,Name577,Surname577,42,F,Bajío,Aguascalientes,Ciudad Agu-48,None
+C100578,2025-05-23,Name578,Surname578,18,M,Sur,Chiapas,Ciudad Chi-135,None
+C100579,2024-01-03,Name579,Surname579,37,M,Sureste,Yucatán,Ciudad Yuc-187,Silver
+C100580,2022-08-23,Name580,Surname580,45,F,Bajío,Querétaro,Ciudad Que-69,None
+C100581,2023-10-20,Name581,Surname581,23,M,CDMX,CDMX,Benito Juárez,None
+C100582,2024-01-21,Name582,Surname582,49,F,Centro,Estado de México,Naucalpan,Silver
+C100583,2023-08-11,Name583,Surname583,38,F,Centro,Tlaxcala,Ciudad Tla-11,Gold
+C100584,2024-10-29,Name584,Surname584,28,M,Occidente,Jalisco,Tlaquepaque,None
+C100585,2025-01-02,Name585,Surname585,33,M,CDMX,CDMX,Iztapalapa,None
+C100586,2024-08-11,Name586,Surname586,39,F,CDMX,CDMX,Miguel Hidalgo,Gold
+C100587,2023-05-07,Name587,Surname587,35,F,Centro,Hidalgo,Ciudad Hid-143,Gold
+C100588,2024-07-01,Name588,Surname588,39,F,Centro,Puebla,Puebla,Silver
+C100589,2025-06-30,Name589,Surname589,26,F,CDMX,CDMX,Benito Juárez,None
+C100590,2025-06-07,Name590,Surname590,36,M,Norte,Tamaulipas,Ciudad Tam-192,Gold
+C100591,2025-04-12,Name591,Surname591,21,F,Bajío,Querétaro,Ciudad Que-131,None
+C100592,2025-04-06,Name592,Surname592,33,F,CDMX,CDMX,Miguel Hidalgo,Silver
+C100593,2022-06-19,Name593,Surname593,26,F,CDMX,CDMX,Iztapalapa,None
+C100594,2024-08-03,Name594,Surname594,27,M,CDMX,CDMX,Miguel Hidalgo,Silver
+C100595,2024-03-05,Name595,Surname595,45,F,Sur,Oaxaca,Ciudad Oax-122,None
+C100596,2023-09-26,Name596,Surname596,44,F,Bajío,Querétaro,Ciudad Que-69,None
+C100597,2025-05-02,Name597,Surname597,39,M,CDMX,CDMX,Miguel Hidalgo,None
+C100598,2022-01-29,Name598,Surname598,24,M,CDMX,CDMX,Cuauhtémoc,None
+C100599,2025-04-03,Name599,Surname599,31,F,Centro,Morelos,Ciudad Mor-23,Silver
+C100600,2022-12-05,Name600,Surname600,45,M,Norte,Tamaulipas,Ciudad Tam-181,Gold
+C100601,2025-10-20,Name601,Surname601,35,M,Centro,Morelos,Ciudad Mor-37,Platinum
+C100602,2025-09-27,Name602,Surname602,55,M,Occidente,Colima,Ciudad Col-9,None
+C100603,2023-05-15,Name603,Surname603,38,F,CDMX,CDMX,Miguel Hidalgo,Silver
+C100604,2023-05-26,Name604,Surname604,36,F,CDMX,CDMX,Benito Juárez,Silver
+C100605,2025-09-12,Name605,Surname605,31,F,Centro,Puebla,Puebla,None
+C100606,2022-08-05,Name606,Surname606,35,M,Norte,Chihuahua,Ciudad Chi-15,None
+C100607,2025-08-17,Name607,Surname607,33,F,Sureste,Quintana Roo,Ciudad Qui-131,Silver
+C100608,2025-03-01,Name608,Surname608,40,F,Norte,Chihuahua,Ciudad Chi-93,Gold
+C100609,2024-12-29,Name609,Surname609,43,F,Bajío,Aguascalientes,Ciudad Agu-198,Silver
+C100610,2025-06-29,Name610,Surname610,27,F,Bajío,Querétaro,Ciudad Que-17,None
+C100611,2023-03-21,Name611,Surname611,22,M,Bajío,Guanajuato,Ciudad Gua-154,None
+C100612,2024-05-25,Name612,Surname612,18,F,Norte,Baja California,Ciudad Baj-149,None
+C100613,2025-04-20,Name613,Surname613,39,M,Norte,Chihuahua,Ciudad Chi-72,Silver
+C100614,2022-06-16,Name614,Surname614,24,F,Norte,Chihuahua,Ciudad Chi-149,Silver
+C100615,2022-04-01,Name615,Surname615,18,M,Bajío,Querétaro,Ciudad Que-121,None
+C100616,2023-12-15,Name616,Surname616,37,M,Bajío,Querétaro,Ciudad Que-11,Gold
+C100617,2022-02-08,Name617,Surname617,56,M,Centro,Hidalgo,Ciudad Hid-166,None
+C100618,2025-02-23,Name618,Surname618,34,F,CDMX,CDMX,Coyoacán,Platinum
+C100619,2022-06-22,Name619,Surname619,42,M,CDMX,CDMX,Coyoacán,None
+C100620,2023-10-15,Name620,Surname620,35,F,Norte,Coahuila,Ciudad Coa-72,None
+C100621,2024-01-24,Name621,Surname621,33,M,Bajío,San Luis Potosí,Ciudad San-106,None
+C100622,2025-05-28,Name622,Surname622,42,M,CDMX,CDMX,Cuauhtémoc,None
+C100623,2024-12-17,Name623,Surname623,31,F,Centro,Tlaxcala,Ciudad Tla-125,None
+C100624,2023-04-21,Name624,Surname624,36,M,Centro,Estado de México,Ecatepec,Silver
+C100625,2023-04-01,Name625,Surname625,37,M,CDMX,CDMX,Cuauhtémoc,Silver
+C100626,2024-04-08,Name626,Surname626,28,F,Sur,Chiapas,Ciudad Chi-35,Silver
+C100627,2024-06-13,Name627,Surname627,43,M,CDMX,CDMX,Cuauhtémoc,None
+C100628,2025-10-16,Name628,Surname628,32,M,Bajío,Aguascalientes,Ciudad Agu-119,None
+C100629,2024-10-21,Name629,Surname629,27,M,CDMX,CDMX,Iztapalapa,None
+C100630,2023-01-22,Name630,Surname630,39,F,Occidente,Jalisco,Tlaquepaque,Silver
+C100631,2022-12-14,Name631,Surname631,26,F,CDMX,CDMX,Miguel Hidalgo,None
+C100632,2022-07-09,Name632,Surname632,34,F,Occidente,Nayarit,Ciudad Nay-14,Gold
+C100633,2023-05-20,Name633,Surname633,34,F,Centro,Hidalgo,Ciudad Hid-14,Silver
+C100634,2025-04-29,Name634,Surname634,44,M,CDMX,CDMX,Coyoacán,None
+C100635,2025-10-24,Name635,Surname635,38,M,Bajío,Aguascalientes,Ciudad Agu-10,None
+C100636,2024-04-03,Name636,Surname636,34,F,Occidente,Colima,Ciudad Col-140,None
+C100637,2024-07-17,Name637,Surname637,41,M,Sur,Oaxaca,Ciudad Oax-38,None
+C100638,2024-07-22,Name638,Surname638,47,M,Norte,Baja California,Ciudad Baj-108,Gold
+C100639,2025-02-14,Name639,Surname639,39,M,Centro,Estado de México,Toluca,Gold
+C100640,2022-05-14,Name640,Surname640,34,M,Norte,Chihuahua,Ciudad Chi-119,None
+C100641,2022-02-27,Name641,Surname641,22,X,CDMX,CDMX,Coyoacán,Silver
+C100642,2023-11-16,Name642,Surname642,24,M,CDMX,CDMX,Coyoacán,Silver
+C100643,2023-11-03,Name643,Surname643,31,F,Centro,Morelos,Ciudad Mor-34,Silver
+C100644,2022-06-22,Name644,Surname644,29,M,CDMX,CDMX,Iztapalapa,None
+C100645,2024-03-25,Name645,Surname645,32,F,Occidente,Jalisco,Tlaquepaque,None
+C100646,2025-03-18,Name646,Surname646,35,M,CDMX,CDMX,Cuauhtémoc,None
+C100647,2022-03-21,Name647,Surname647,39,M,Occidente,Colima,Ciudad Col-169,Gold
+C100648,2024-06-04,Name648,Surname648,33,F,Occidente,Nayarit,Ciudad Nay-10,None
+C100649,2025-05-21,Name649,Surname649,38,F,Sureste,Veracruz,Ciudad Ver-122,None
+C100650,2022-07-22,Name650,Surname650,35,M,Centro,Tlaxcala,Ciudad Tla-145,Gold
+C100651,2024-02-03,Name651,Surname651,18,M,Norte,Baja California,Ciudad Baj-145,Silver
+C100652,2025-06-06,Name652,Surname652,26,M,Bajío,Aguascalientes,Ciudad Agu-195,Gold
+C100653,2025-06-04,Name653,Surname653,33,M,Sureste,Veracruz,Ciudad Ver-190,None
+C100654,2022-02-16,Name654,Surname654,23,M,Occidente,Colima,Ciudad Col-115,None
+C100655,2025-06-10,Name655,Surname655,39,F,Norte,Tamaulipas,Ciudad Tam-1,Gold
+C100656,2025-08-21,Name656,Surname656,48,M,Centro,Hidalgo,Ciudad Hid-12,None
+C100657,2025-03-12,Name657,Surname657,45,M,Bajío,San Luis Potosí,Ciudad San-103,None
+C100658,2025-10-28,Name658,Surname658,32,F,Centro,Morelos,Ciudad Mor-4,None
+C100659,2025-07-06,Name659,Surname659,47,F,CDMX,CDMX,Benito Juárez,None
+C100660,2023-10-18,Name660,Surname660,35,F,Sureste,Tabasco,Ciudad Tab-170,None
+C100661,2023-04-16,Name661,Surname661,31,M,Occidente,Colima,Ciudad Col-141,Gold
+C100662,2024-08-28,Name662,Surname662,28,M,Occidente,Michoacán,Ciudad Mic-98,Gold
+C100663,2024-11-01,Name663,Surname663,31,F,Occidente,Nayarit,Ciudad Nay-106,Gold
+C100664,2025-09-15,Name664,Surname664,31,M,Norte,Sonora,Ciudad Son-85,None
+C100665,2024-01-06,Name665,Surname665,36,M,Sur,Chiapas,Ciudad Chi-121,None
+C100666,2024-02-23,Name666,Surname666,35,F,Occidente,Colima,Ciudad Col-132,None
+C100667,2024-08-25,Name667,Surname667,34,F,Occidente,Colima,Ciudad Col-82,Gold
+C100668,2022-12-24,Name668,Surname668,38,F,CDMX,CDMX,Iztapalapa,None
+C100669,2024-08-29,Name669,Surname669,45,M,Occidente,Nayarit,Ciudad Nay-197,Silver
+C100670,2023-10-30,Name670,Surname670,43,M,CDMX,CDMX,Cuauhtémoc,Silver
+C100671,2023-01-08,Name671,Surname671,21,F,Norte,Coahuila,Ciudad Coa-19,None
+C100672,2024-10-28,Name672,Surname672,18,M,CDMX,CDMX,Benito Juárez,None
+C100673,2025-02-19,Name673,Surname673,42,F,Sureste,Campeche,Ciudad Cam-130,Platinum
+C100674,2025-10-03,Name674,Surname674,22,F,CDMX,CDMX,Iztapalapa,Platinum
+C100675,2023-11-07,Name675,Surname675,32,F,Sureste,Tabasco,Ciudad Tab-12,None
+C100676,2022-03-31,Name676,Surname676,23,M,Centro,Puebla,San Andrés Cholula,None
+C100677,2023-11-29,Name677,Surname677,18,M,Bajío,Zacatecas,Ciudad Zac-81,Platinum
+C100678,2025-09-01,Name678,Surname678,39,F,CDMX,CDMX,Coyoacán,None
+C100679,2025-04-16,Name679,Surname679,41,F,Bajío,Aguascalientes,Ciudad Agu-74,None
+C100680,2023-06-24,Name680,Surname680,29,F,Occidente,Jalisco,Guadalajara,None
+C100681,2024-01-02,Name681,Surname681,18,M,Centro,Puebla,Puebla,None
+C100682,2024-05-18,Name682,Surname682,29,M,Norte,Nuevo León,Apodaca,None
+C100683,2022-02-10,Name683,Surname683,38,F,Occidente,Michoacán,Ciudad Mic-98,None
+C100684,2024-01-10,Name684,Surname684,21,F,Centro,Puebla,San Andrés Cholula,None
+C100685,2023-05-17,Name685,Surname685,36,F,CDMX,CDMX,Benito Juárez,None
+C100686,2024-08-16,Name686,Surname686,34,M,Centro,Morelos,Ciudad Mor-6,Platinum
+C100687,2025-03-14,Name687,Surname687,39,F,Norte,Nuevo León,Monterrey,Gold
+C100688,2025-05-09,Name688,Surname688,35,F,Bajío,Aguascalientes,Ciudad Agu-136,Gold
+C100689,2024-07-17,Name689,Surname689,25,F,CDMX,CDMX,Cuauhtémoc,Silver
+C100690,2023-04-06,Name690,Surname690,45,M,Sur,Chiapas,Ciudad Chi-125,None
+C100691,2024-01-02,Name691,Surname691,33,M,Bajío,Aguascalientes,Ciudad Agu-51,None
+C100692,2024-01-22,Name692,Surname692,34,F,Centro,Tlaxcala,Ciudad Tla-11,Gold
+C100693,2024-07-13,Name693,Surname693,26,M,CDMX,CDMX,Cuauhtémoc,None
+C100694,2024-06-27,Name694,Surname694,30,M,Bajío,Zacatecas,Ciudad Zac-191,None
+C100695,2025-06-30,Name695,Surname695,26,F,Norte,Coahuila,Ciudad Coa-185,Silver
+C100696,2023-01-25,Name696,Surname696,32,M,Bajío,Guanajuato,Ciudad Gua-127,None
+C100697,2024-06-01,Name697,Surname697,49,F,Sur,Guerrero,Ciudad Gue-140,None
+C100698,2022-09-13,Name698,Surname698,22,M,Occidente,Colima,Ciudad Col-73,Platinum
+C100699,2023-12-10,Name699,Surname699,19,F,Centro,Puebla,San Pedro Cholula,Gold
+C100700,2023-03-26,Name700,Surname700,47,F,Centro,Tlaxcala,Ciudad Tla-2,None
+C100701,2022-01-10,Name701,Surname701,32,M,Centro,Estado de México,Ecatepec,Platinum
+C100702,2024-04-03,Name702,Surname702,28,M,Occidente,Colima,Ciudad Col-8,Silver
+C100703,2024-03-08,Name703,Surname703,43,M,CDMX,CDMX,Coyoacán,Silver
+C100704,2025-06-19,Name704,Surname704,29,M,Norte,Tamaulipas,Ciudad Tam-139,None
+C100705,2025-06-28,Name705,Surname705,50,F,Sureste,Veracruz,Ciudad Ver-124,None
+C100706,2024-05-26,Name706,Surname706,40,F,CDMX,CDMX,Cuauhtémoc,Silver
+C100707,2024-10-25,Name707,Surname707,30,M,Bajío,Aguascalientes,Ciudad Agu-53,Gold
+C100708,2025-02-16,Name708,Surname708,53,M,CDMX,CDMX,Cuauhtémoc,Silver
+C100709,2024-10-12,Name709,Surname709,29,M,Norte,Tamaulipas,Ciudad Tam-10,None
+C100710,2023-01-09,Name710,Surname710,41,F,Bajío,Querétaro,Ciudad Que-112,None
+C100711,2024-12-24,Name711,Surname711,37,M,CDMX,CDMX,Benito Juárez,Gold
+C100712,2022-05-26,Name712,Surname712,46,F,CDMX,CDMX,Coyoacán,None
+C100713,2022-08-12,Name713,Surname713,48,F,CDMX,CDMX,Cuauhtémoc,None
+C100714,2025-06-16,Name714,Surname714,34,F,Centro,Tlaxcala,Ciudad Tla-8,None
+C100715,2022-06-26,Name715,Surname715,27,M,Sureste,Quintana Roo,Ciudad Qui-36,None
+C100716,2024-05-02,Name716,Surname716,38,F,Norte,Nuevo León,San Pedro,Silver
+C100717,2025-07-29,Name717,Surname717,28,M,Sur,Oaxaca,Ciudad Oax-106,Silver
+C100718,2022-03-04,Name718,Surname718,52,M,Sureste,Quintana Roo,Ciudad Qui-14,None
+C100719,2025-05-25,Name719,Surname719,35,F,Centro,Morelos,Ciudad Mor-182,None
+C100720,2024-04-06,Name720,Surname720,31,F,CDMX,CDMX,Iztapalapa,Gold
+C100721,2024-03-05,Name721,Surname721,36,M,Norte,Baja California,Ciudad Baj-86,None
+C100722,2023-11-20,Name722,Surname722,22,M,Occidente,Colima,Ciudad Col-149,None
+C100723,2022-04-15,Name723,Surname723,25,M,Bajío,Aguascalientes,Ciudad Agu-50,Platinum
+C100724,2025-01-27,Name724,Surname724,45,M,Bajío,Aguascalientes,Ciudad Agu-167,None
+C100725,2023-05-26,Name725,Surname725,28,M,Sureste,Campeche,Ciudad Cam-20,Gold
+C100726,2023-01-20,Name726,Surname726,25,M,CDMX,CDMX,Cuauhtémoc,None
+C100727,2023-02-09,Name727,Surname727,39,M,Bajío,Guanajuato,Ciudad Gua-87,Silver
+C100728,2024-04-02,Name728,Surname728,45,F,CDMX,CDMX,Coyoacán,None
+C100729,2023-06-02,Name729,Surname729,40,F,Sureste,Campeche,Ciudad Cam-135,Platinum
+C100730,2023-04-21,Name730,Surname730,43,F,Norte,Chihuahua,Ciudad Chi-137,None
+C100731,2023-12-10,Name731,Surname731,27,M,Sureste,Quintana Roo,Ciudad Qui-129,None
+C100732,2024-02-10,Name732,Surname732,21,F,Norte,Baja California,Ciudad Baj-154,Platinum
+C100733,2024-11-12,Name733,Surname733,48,F,CDMX,CDMX,Cuauhtémoc,None
+C100734,2024-09-23,Name734,Surname734,31,F,Centro,Estado de México,Naucalpan,None
+C100735,2023-11-08,Name735,Surname735,32,F,Centro,Estado de México,Toluca,None
+C100736,2023-12-15,Name736,Surname736,46,F,Occidente,Colima,Ciudad Col-166,Silver
+C100737,2022-03-24,Name737,Surname737,39,F,CDMX,CDMX,Coyoacán,None
+C100738,2025-03-14,Name738,Surname738,38,M,Occidente,Nayarit,Ciudad Nay-38,None
+C100739,2025-01-13,Name739,Surname739,53,F,Norte,Chihuahua,Ciudad Chi-189,Silver
+C100740,2025-01-06,Name740,Surname740,28,F,CDMX,CDMX,Benito Juárez,None
+C100741,2023-04-02,Name741,Surname741,42,F,Sur,Oaxaca,Ciudad Oax-44,Platinum
+C100742,2022-01-01,Name742,Surname742,35,F,Occidente,Michoacán,Ciudad Mic-86,Gold
+C100743,2022-02-20,Name743,Surname743,36,M,Centro,Morelos,Ciudad Mor-44,Silver
+C100744,2023-11-16,Name744,Surname744,48,M,Occidente,Michoacán,Ciudad Mic-74,Gold
+C100745,2023-12-18,Name745,Surname745,39,F,Norte,Nuevo León,Apodaca,Silver
+C100746,2023-03-25,Name746,Surname746,39,F,CDMX,CDMX,Benito Juárez,None
+C100747,2024-05-30,Name747,Surname747,44,F,CDMX,CDMX,Cuauhtémoc,Silver
+C100748,2023-05-03,Name748,Surname748,31,M,Bajío,Aguascalientes,Ciudad Agu-119,None
+C100749,2022-02-03,Name749,Surname749,26,M,Occidente,Jalisco,Zapopan,None
+C100750,2025-10-03,Name750,Surname750,25,F,CDMX,CDMX,Benito Juárez,Gold
+C100751,2022-04-05,Name751,Surname751,18,F,Bajío,Zacatecas,Ciudad Zac-190,None
+C100752,2024-12-31,Name752,Surname752,53,F,CDMX,CDMX,Miguel Hidalgo,Gold
+C100753,2022-06-03,Name753,Surname753,24,M,CDMX,CDMX,Coyoacán,None
+C100754,2022-09-07,Name754,Surname754,32,F,CDMX,CDMX,Coyoacán,Silver
+C100755,2023-11-05,Name755,Surname755,32,M,CDMX,CDMX,Cuauhtémoc,None
+C100756,2023-03-14,Name756,Surname756,37,F,Occidente,Jalisco,Zapopan,Silver
+C100757,2022-04-28,Name757,Surname757,41,M,Sureste,Quintana Roo,Ciudad Qui-122,Silver
+C100758,2024-02-10,Name758,Surname758,42,M,Bajío,Aguascalientes,Ciudad Agu-134,Silver
+C100759,2025-08-22,Name759,Surname759,29,F,CDMX,CDMX,Iztapalapa,None
+C100760,2022-09-25,Name760,Surname760,32,F,Centro,Puebla,San Andrés Cholula,None
+C100761,2024-12-13,Name761,Surname761,37,M,CDMX,CDMX,Iztapalapa,None
+C100762,2022-08-24,Name762,Surname762,32,F,Bajío,Aguascalientes,Ciudad Agu-145,Silver
+C100763,2023-01-24,Name763,Surname763,48,M,Centro,Estado de México,Ecatepec,Gold
+C100764,2024-09-16,Name764,Surname764,38,M,Norte,Chihuahua,Ciudad Chi-51,None
+C100765,2024-02-02,Name765,Surname765,41,M,CDMX,CDMX,Coyoacán,Silver
+C100766,2023-02-05,Name766,Surname766,40,M,CDMX,CDMX,Iztapalapa,Gold
+C100767,2023-09-16,Name767,Surname767,45,F,Bajío,Guanajuato,Ciudad Gua-38,None
+C100768,2024-02-06,Name768,Surname768,36,M,Centro,Hidalgo,Ciudad Hid-152,Silver
+C100769,2025-08-19,Name769,Surname769,22,F,CDMX,CDMX,Cuauhtémoc,Gold
+C100770,2024-07-07,Name770,Surname770,38,F,Norte,Tamaulipas,Ciudad Tam-51,None
+C100771,2025-05-15,Name771,Surname771,28,M,Occidente,Jalisco,Guadalajara,None
+C100772,2025-06-06,Name772,Surname772,29,F,Centro,Tlaxcala,Ciudad Tla-10,None
+C100773,2024-05-02,Name773,Surname773,39,M,Centro,Hidalgo,Ciudad Hid-120,Platinum
+C100774,2023-08-01,Name774,Surname774,45,F,Centro,Estado de México,Tlalnepantla,Gold
+C100775,2022-03-16,Name775,Surname775,34,M,Occidente,Michoacán,Ciudad Mic-149,Silver
+C100776,2023-03-11,Name776,Surname776,37,M,Norte,Sonora,Ciudad Son-70,None
+C100777,2022-04-13,Name777,Surname777,49,M,Occidente,Nayarit,Ciudad Nay-85,None
+C100778,2024-02-03,Name778,Surname778,36,M,Bajío,Guanajuato,Ciudad Gua-57,None
+C100779,2024-01-08,Name779,Surname779,57,M,Bajío,Querétaro,Ciudad Que-126,None
+C100780,2024-03-16,Name780,Surname780,39,F,Occidente,Jalisco,Guadalajara,Silver
+C100781,2025-08-22,Name781,Surname781,18,F,CDMX,CDMX,Iztapalapa,Platinum
+C100782,2022-04-08,Name782,Surname782,41,F,Centro,Tlaxcala,Ciudad Tla-39,Gold
+C100783,2024-03-08,Name783,Surname783,37,F,Bajío,Zacatecas,Ciudad Zac-33,Silver
+C100784,2025-09-20,Name784,Surname784,46,M,Norte,Sonora,Ciudad Son-187,None
+C100785,2024-05-08,Name785,Surname785,40,M,Norte,Coahuila,Ciudad Coa-18,None
+C100786,2023-03-11,Name786,Surname786,33,M,Bajío,Zacatecas,Ciudad Zac-184,None
+C100787,2023-03-23,Name787,Surname787,23,M,Bajío,San Luis Potosí,Ciudad San-57,Silver
+C100788,2025-08-24,Name788,Surname788,32,F,Sur,Oaxaca,Ciudad Oax-96,Gold
+C100789,2022-09-06,Name789,Surname789,26,F,Bajío,San Luis Potosí,Ciudad San-48,None
+C100790,2022-06-15,Name790,Surname790,29,M,Sureste,Campeche,Ciudad Cam-42,None
+C100791,2024-09-10,Name791,Surname791,39,M,Norte,Sonora,Ciudad Son-27,None
+C100792,2025-09-20,Name792,Surname792,49,F,Norte,Tamaulipas,Ciudad Tam-74,None
+C100793,2024-10-16,Name793,Surname793,38,F,Norte,Nuevo León,Monterrey,None
+C100794,2023-06-26,Name794,Surname794,23,M,Centro,Tlaxcala,Ciudad Tla-110,None
+C100795,2024-01-29,Name795,Surname795,38,F,Bajío,Zacatecas,Ciudad Zac-180,None
+C100796,2025-02-03,Name796,Surname796,45,F,CDMX,CDMX,Cuauhtémoc,Gold
+C100797,2022-03-22,Name797,Surname797,29,M,Norte,Sonora,Ciudad Son-170,Silver
+C100798,2022-05-13,Name798,Surname798,33,M,Sureste,Veracruz,Ciudad Ver-32,None
+C100799,2024-03-07,Name799,Surname799,34,F,CDMX,CDMX,Coyoacán,None
+C100800,2024-06-18,Name800,Surname800,27,F,Centro,Estado de México,Tlalnepantla,None
+C100801,2022-05-18,Name801,Surname801,40,F,Norte,Nuevo León,Apodaca,None
+C100802,2022-07-03,Name802,Surname802,33,M,Centro,Hidalgo,Ciudad Hid-26,None
+C100803,2025-09-15,Name803,Surname803,38,M,Norte,Coahuila,Ciudad Coa-25,None
+C100804,2024-02-24,Name804,Surname804,26,F,Norte,Coahuila,Ciudad Coa-75,Silver
+C100805,2024-09-10,Name805,Surname805,30,F,Bajío,Querétaro,Ciudad Que-23,Silver
+C100806,2022-03-10,Name806,Surname806,41,M,Centro,Tlaxcala,Ciudad Tla-57,None
+C100807,2023-06-30,Name807,Surname807,31,F,Occidente,Jalisco,Zapopan,Gold
+C100808,2022-02-22,Name808,Surname808,50,F,Sureste,Tabasco,Ciudad Tab-180,None
+C100809,2022-07-24,Name809,Surname809,30,F,CDMX,CDMX,Iztapalapa,None
+C100810,2022-05-06,Name810,Surname810,36,F,Sureste,Yucatán,Ciudad Yuc-126,Silver
+C100811,2022-02-12,Name811,Surname811,42,F,Centro,Puebla,Puebla,Silver
+C100812,2022-04-21,Name812,Surname812,21,M,Occidente,Colima,Ciudad Col-87,Gold
+C100813,2024-01-31,Name813,Surname813,18,F,Bajío,Aguascalientes,Ciudad Agu-31,Silver
+C100814,2025-04-21,Name814,Surname814,20,M,Norte,Chihuahua,Ciudad Chi-64,Gold
+C100815,2024-04-27,Name815,Surname815,45,F,Norte,Coahuila,Ciudad Coa-199,Gold
+C100816,2022-04-05,Name816,Surname816,29,M,CDMX,CDMX,Cuauhtémoc,Silver
+C100817,2025-10-29,Name817,Surname817,57,F,CDMX,CDMX,Miguel Hidalgo,None
+C100818,2024-06-18,Name818,Surname818,29,M,Occidente,Colima,Ciudad Col-33,Silver
+C100819,2022-12-26,Name819,Surname819,36,M,Bajío,Guanajuato,Ciudad Gua-2,Platinum
+C100820,2024-06-18,Name820,Surname820,48,M,Occidente,Michoacán,Ciudad Mic-18,Silver
+C100821,2022-10-08,Name821,Surname821,52,M,Norte,Nuevo León,Apodaca,None
+C100822,2025-05-03,Name822,Surname822,53,F,Centro,Tlaxcala,Ciudad Tla-175,Silver
+C100823,2025-05-03,Name823,Surname823,45,F,Centro,Estado de México,Tlalnepantla,None
+C100824,2023-10-29,Name824,Surname824,43,F,Norte,Tamaulipas,Ciudad Tam-161,None
+C100825,2022-04-03,Name825,Surname825,39,M,Sureste,Veracruz,Ciudad Ver-84,None
+C100826,2023-11-03,Name826,Surname826,41,M,CDMX,CDMX,Coyoacán,Silver
+C100827,2022-03-02,Name827,Surname827,29,M,CDMX,CDMX,Miguel Hidalgo,Gold
+C100828,2023-09-26,Name828,Surname828,27,M,Centro,Morelos,Ciudad Mor-35,None
+C100829,2024-12-10,Name829,Surname829,34,F,Occidente,Michoacán,Ciudad Mic-179,None
+C100830,2024-10-25,Name830,Surname830,32,M,Centro,Hidalgo,Ciudad Hid-114,None
+C100831,2023-08-27,Name831,Surname831,30,M,Norte,Chihuahua,Ciudad Chi-146,Silver
+C100832,2023-11-13,Name832,Surname832,40,M,Centro,Estado de México,Toluca,None
+C100833,2023-06-18,Name833,Surname833,43,M,CDMX,CDMX,Iztapalapa,None
+C100834,2024-04-17,Name834,Surname834,35,F,CDMX,CDMX,Cuauhtémoc,None
+C100835,2023-10-07,Name835,Surname835,47,F,Bajío,San Luis Potosí,Ciudad San-110,None
+C100836,2022-08-21,Name836,Surname836,24,M,Bajío,Guanajuato,Ciudad Gua-88,None
+C100837,2023-06-08,Name837,Surname837,32,M,Sur,Oaxaca,Ciudad Oax-72,Silver
+C100838,2022-12-12,Name838,Surname838,28,M,Norte,Baja California,Ciudad Baj-125,None
+C100839,2024-12-05,Name839,Surname839,18,M,Centro,Morelos,Ciudad Mor-30,Silver
+C100840,2023-06-30,Name840,Surname840,33,M,Centro,Puebla,San Andrés Cholula,None
+C100841,2025-01-06,Name841,Surname841,33,F,CDMX,CDMX,Iztapalapa,None
+C100842,2025-01-01,Name842,Surname842,48,F,Sureste,Quintana Roo,Ciudad Qui-172,None
+C100843,2024-03-04,Name843,Surname843,40,F,Centro,Tlaxcala,Ciudad Tla-53,Silver
+C100844,2022-09-06,Name844,Surname844,25,M,Sur,Oaxaca,Ciudad Oax-138,Gold
+C100845,2022-02-16,Name845,Surname845,51,M,CDMX,CDMX,Miguel Hidalgo,Gold
+C100846,2025-02-18,Name846,Surname846,45,F,Centro,Hidalgo,Ciudad Hid-87,Silver
+C100847,2022-08-02,Name847,Surname847,39,F,Occidente,Jalisco,Guadalajara,None
+C100848,2022-08-27,Name848,Surname848,32,F,Occidente,Colima,Ciudad Col-180,Gold
+C100849,2024-12-15,Name849,Surname849,25,M,Sureste,Campeche,Ciudad Cam-177,Silver
+C100850,2022-12-16,Name850,Surname850,31,F,Centro,Tlaxcala,Ciudad Tla-139,None
+C100851,2022-04-17,Name851,Surname851,44,M,CDMX,CDMX,Coyoacán,Gold
+C100852,2024-04-10,Name852,Surname852,51,F,Centro,Hidalgo,Ciudad Hid-194,None
+C100853,2022-02-17,Name853,Surname853,48,F,CDMX,CDMX,Cuauhtémoc,None
+C100854,2022-12-03,Name854,Surname854,30,F,Occidente,Michoacán,Ciudad Mic-186,None
+C100855,2024-11-15,Name855,Surname855,24,M,Bajío,Zacatecas,Ciudad Zac-164,None
+C100856,2024-03-14,Name856,Surname856,35,F,CDMX,CDMX,Iztapalapa,None
+C100857,2025-07-04,Name857,Surname857,18,M,CDMX,CDMX,Benito Juárez,None
+C100858,2022-01-08,Name858,Surname858,37,M,Sur,Chiapas,Ciudad Chi-161,None
+C100859,2023-09-17,Name859,Surname859,33,M,Norte,Chihuahua,Ciudad Chi-175,None
+C100860,2025-06-30,Name860,Surname860,30,F,CDMX,CDMX,Iztapalapa,Silver
+C100861,2023-12-20,Name861,Surname861,20,M,Centro,Puebla,San Andrés Cholula,Silver
+C100862,2022-10-30,Name862,Surname862,39,M,Occidente,Colima,Ciudad Col-13,None
+C100863,2023-10-01,Name863,Surname863,29,F,Bajío,Aguascalientes,Ciudad Agu-40,None
+C100864,2022-02-25,Name864,Surname864,23,M,Occidente,Michoacán,Ciudad Mic-89,None
+C100865,2023-12-27,Name865,Surname865,18,F,Bajío,Zacatecas,Ciudad Zac-68,Gold
+C100866,2023-06-10,Name866,Surname866,34,M,Sureste,Yucatán,Ciudad Yuc-42,None
+C100867,2023-04-19,Name867,Surname867,50,M,Centro,Puebla,Puebla,None
+C100868,2022-01-28,Name868,Surname868,49,F,CDMX,CDMX,Miguel Hidalgo,None
+C100869,2022-03-19,Name869,Surname869,30,M,Occidente,Colima,Ciudad Col-147,Silver
+C100870,2025-05-24,Name870,Surname870,29,M,Centro,Morelos,Ciudad Mor-94,None
+C100871,2022-12-31,Name871,Surname871,38,F,Centro,Puebla,San Andrés Cholula,None
+C100872,2023-10-28,Name872,Surname872,25,F,Sureste,Campeche,Ciudad Cam-19,None
+C100873,2023-06-10,Name873,Surname873,37,F,Sur,Oaxaca,Ciudad Oax-186,None
+C100874,2023-11-30,Name874,Surname874,41,M,Sur,Chiapas,Ciudad Chi-23,Gold
+C100875,2025-08-28,Name875,Surname875,45,M,Sureste,Veracruz,Ciudad Ver-54,Gold
+C100876,2024-06-01,Name876,Surname876,33,F,Centro,Estado de México,Ecatepec,Silver
+C100877,2024-10-27,Name877,Surname877,32,F,Occidente,Nayarit,Ciudad Nay-65,Silver
+C100878,2024-10-23,Name878,Surname878,26,F,CDMX,CDMX,Miguel Hidalgo,None
+C100879,2024-07-07,Name879,Surname879,27,F,Bajío,San Luis Potosí,Ciudad San-140,Silver
+C100880,2024-01-20,Name880,Surname880,32,F,Occidente,Nayarit,Ciudad Nay-24,Silver
+C100881,2022-12-29,Name881,Surname881,37,F,Occidente,Colima,Ciudad Col-34,None
+C100882,2025-07-21,Name882,Surname882,42,M,CDMX,CDMX,Miguel Hidalgo,Gold
+C100883,2024-03-16,Name883,Surname883,27,F,Bajío,San Luis Potosí,Ciudad San-53,None
+C100884,2024-01-09,Name884,Surname884,47,M,Centro,Hidalgo,Ciudad Hid-136,None
+C100885,2024-11-04,Name885,Surname885,32,M,Bajío,Aguascalientes,Ciudad Agu-18,Silver
+C100886,2025-04-30,Name886,Surname886,34,F,Bajío,Aguascalientes,Ciudad Agu-57,Silver
+C100887,2023-04-30,Name887,Surname887,27,F,Bajío,Aguascalientes,Ciudad Agu-112,Silver
+C100888,2022-01-28,Name888,Surname888,18,M,Centro,Hidalgo,Ciudad Hid-5,None
+C100889,2023-12-15,Name889,Surname889,42,M,CDMX,CDMX,Miguel Hidalgo,Gold
+C100890,2024-11-28,Name890,Surname890,41,M,Norte,Sonora,Ciudad Son-154,None
+C100891,2025-07-20,Name891,Surname891,31,F,Occidente,Jalisco,Zapopan,None
+C100892,2025-06-08,Name892,Surname892,35,F,CDMX,CDMX,Benito Juárez,Platinum
+C100893,2022-03-27,Name893,Surname893,39,M,Bajío,San Luis Potosí,Ciudad San-158,Silver
+C100894,2022-05-06,Name894,Surname894,20,M,Centro,Hidalgo,Ciudad Hid-182,None
+C100895,2024-03-22,Name895,Surname895,29,F,CDMX,CDMX,Iztapalapa,Silver
+C100896,2023-06-21,Name896,Surname896,41,M,Bajío,Zacatecas,Ciudad Zac-13,None
+C100897,2022-05-25,Name897,Surname897,23,F,CDMX,CDMX,Benito Juárez,None
+C100898,2025-05-20,Name898,Surname898,37,F,CDMX,CDMX,Cuauhtémoc,None
+C100899,2022-01-25,Name899,Surname899,22,M,CDMX,CDMX,Cuauhtémoc,Platinum
+C100900,2022-03-08,Name900,Surname900,38,F,Bajío,Guanajuato,Ciudad Gua-83,None
+C100901,2022-08-21,Name901,Surname901,34,M,Centro,Estado de México,Toluca,Silver
+C100902,2022-04-19,Name902,Surname902,19,M,Centro,Morelos,Ciudad Mor-29,None
+C100903,2025-03-15,Name903,Surname903,44,F,Occidente,Michoacán,Ciudad Mic-3,Silver
+C100904,2022-04-21,Name904,Surname904,27,M,CDMX,CDMX,Iztapalapa,None
+C100905,2022-08-16,Name905,Surname905,27,X,Bajío,San Luis Potosí,Ciudad San-90,Silver
+C100906,2022-04-21,Name906,Surname906,36,F,Centro,Puebla,San Pedro Cholula,None
+C100907,2022-02-03,Name907,Surname907,44,M,Norte,Chihuahua,Ciudad Chi-104,Silver
+C100908,2023-09-15,Name908,Surname908,25,M,Bajío,Guanajuato,Ciudad Gua-123,Platinum
+C100909,2025-10-24,Name909,Surname909,35,M,Centro,Tlaxcala,Ciudad Tla-186,Silver
+C100910,2024-01-18,Name910,Surname910,38,M,CDMX,CDMX,Miguel Hidalgo,None
+C100911,2023-08-18,Name911,Surname911,40,M,Norte,Baja California,Ciudad Baj-76,Gold
+C100912,2023-03-01,Name912,Surname912,36,M,Bajío,Querétaro,Ciudad Que-130,None
+C100913,2023-09-05,Name913,Surname913,31,M,Sureste,Campeche,Ciudad Cam-108,Silver
+C100914,2023-11-23,Name914,Surname914,27,F,Centro,Tlaxcala,Ciudad Tla-156,Gold
+C100915,2025-07-29,Name915,Surname915,35,F,Bajío,Guanajuato,Ciudad Gua-82,None
+C100916,2025-09-05,Name916,Surname916,24,F,Norte,Sonora,Ciudad Son-77,None
+C100917,2022-11-11,Name917,Surname917,18,M,CDMX,CDMX,Cuauhtémoc,None
+C100918,2024-05-26,Name918,Surname918,38,M,Bajío,Guanajuato,Ciudad Gua-2,Silver
+C100919,2025-08-05,Name919,Surname919,42,F,Occidente,Michoacán,Ciudad Mic-127,Silver
+C100920,2023-10-24,Name920,Surname920,18,F,Bajío,Guanajuato,Ciudad Gua-135,None
+C100921,2022-10-04,Name921,Surname921,25,M,Sur,Oaxaca,Ciudad Oax-26,None
+C100922,2023-09-16,Name922,Surname922,40,F,Centro,Hidalgo,Ciudad Hid-88,None
+C100923,2023-05-31,Name923,Surname923,53,F,Norte,Baja California,Ciudad Baj-16,None
+C100924,2025-10-05,Name924,Surname924,34,F,Sur,Guerrero,Ciudad Gue-151,None
+C100925,2024-04-22,Name925,Surname925,27,M,Bajío,San Luis Potosí,Ciudad San-168,Gold
+C100926,2022-12-16,Name926,Surname926,32,F,Sur,Chiapas,Ciudad Chi-188,None
+C100927,2024-04-02,Name927,Surname927,46,F,CDMX,CDMX,Coyoacán,Gold
+C100928,2025-03-06,Name928,Surname928,28,F,CDMX,CDMX,Miguel Hidalgo,Silver
+C100929,2024-01-29,Name929,Surname929,27,F,Occidente,Colima,Ciudad Col-73,None
+C100930,2024-06-17,Name930,Surname930,30,F,CDMX,CDMX,Miguel Hidalgo,Silver
+C100931,2022-08-31,Name931,Surname931,25,F,Sur,Oaxaca,Ciudad Oax-32,None
+C100932,2023-06-27,Name932,Surname932,35,M,Bajío,Querétaro,Ciudad Que-15,None
+C100933,2024-11-29,Name933,Surname933,49,F,Centro,Puebla,Puebla,None
+C100934,2022-08-17,Name934,Surname934,37,F,Centro,Tlaxcala,Ciudad Tla-141,None
+C100935,2023-07-02,Name935,Surname935,32,F,Centro,Estado de México,Naucalpan,None
+C100936,2024-07-08,Name936,Surname936,31,M,Centro,Puebla,San Pedro Cholula,None
+C100937,2025-05-31,Name937,Surname937,20,M,Centro,Estado de México,Ecatepec,None
+C100938,2022-01-06,Name938,Surname938,42,F,Bajío,Zacatecas,Ciudad Zac-5,None
+C100939,2025-09-07,Name939,Surname939,33,F,Bajío,Zacatecas,Ciudad Zac-74,None
+C100940,2023-04-13,Name940,Surname940,32,F,Occidente,Michoacán,Ciudad Mic-52,None
+C100941,2022-03-16,Name941,Surname941,63,F,CDMX,CDMX,Benito Juárez,None
+C100942,2022-01-04,Name942,Surname942,37,F,Norte,Nuevo León,Guadalupe,None
+C100943,2023-10-08,Name943,Surname943,27,F,Norte,Tamaulipas,Ciudad Tam-77,Platinum
+C100944,2022-04-28,Name944,Surname944,30,F,Centro,Morelos,Ciudad Mor-169,None
+C100945,2024-05-30,Name945,Surname945,44,F,Bajío,Zacatecas,Ciudad Zac-181,Silver
+C100946,2023-05-19,Name946,Surname946,35,F,Centro,Morelos,Ciudad Mor-110,None
+C100947,2024-08-04,Name947,Surname947,21,M,Centro,Hidalgo,Ciudad Hid-178,Gold
+C100948,2023-07-28,Name948,Surname948,42,M,Occidente,Nayarit,Ciudad Nay-143,None
+C100949,2022-07-13,Name949,Surname949,28,F,CDMX,CDMX,Iztapalapa,Platinum
+C100950,2024-04-26,Name950,Surname950,51,M,Norte,Sonora,Ciudad Son-106,Silver
+C100951,2023-12-16,Name951,Surname951,44,M,CDMX,CDMX,Miguel Hidalgo,None
+C100952,2024-11-15,Name952,Surname952,30,M,CDMX,CDMX,Coyoacán,Gold
+C100953,2022-06-22,Name953,Surname953,46,M,CDMX,CDMX,Cuauhtémoc,None
+C100954,2025-08-16,Name954,Surname954,35,M,Sureste,Quintana Roo,Ciudad Qui-127,None
+C100955,2022-11-22,Name955,Surname955,42,M,Norte,Tamaulipas,Ciudad Tam-7,Silver
+C100956,2025-02-15,Name956,Surname956,38,F,Centro,Morelos,Ciudad Mor-40,Gold
+C100957,2024-04-15,Name957,Surname957,26,F,Sur,Oaxaca,Ciudad Oax-156,None
+C100958,2023-12-25,Name958,Surname958,28,M,Occidente,Colima,Ciudad Col-160,None
+C100959,2022-08-13,Name959,Surname959,43,M,Bajío,San Luis Potosí,Ciudad San-99,Silver
+C100960,2023-06-16,Name960,Surname960,31,F,CDMX,CDMX,Iztapalapa,Silver
+C100961,2022-04-23,Name961,Surname961,30,M,CDMX,CDMX,Coyoacán,Gold
+C100962,2022-05-20,Name962,Surname962,25,F,Sureste,Tabasco,Ciudad Tab-143,Silver
+C100963,2023-07-13,Name963,Surname963,38,F,Sureste,Quintana Roo,Ciudad Qui-85,None
+C100964,2022-01-01,Name964,Surname964,53,F,CDMX,CDMX,Miguel Hidalgo,Gold
+C100965,2022-03-31,Name965,Surname965,24,M,Centro,Estado de México,Naucalpan,None
+C100966,2023-10-16,Name966,Surname966,34,F,Sur,Oaxaca,Ciudad Oax-198,None
+C100967,2022-11-16,Name967,Surname967,47,M,Norte,Chihuahua,Ciudad Chi-65,None
+C100968,2022-05-19,Name968,Surname968,33,F,Centro,Morelos,Ciudad Mor-132,Silver
+C100969,2024-04-24,Name969,Surname969,38,F,Sur,Chiapas,Ciudad Chi-11,None
+C100970,2022-09-16,Name970,Surname970,24,M,Centro,Puebla,San Andrés Cholula,Silver
+C100971,2024-06-20,Name971,Surname971,38,M,Centro,Puebla,San Andrés Cholula,None
+C100972,2023-11-21,Name972,Surname972,32,M,Centro,Puebla,Puebla,None
+C100973,2022-01-10,Name973,Surname973,43,F,Sur,Chiapas,Ciudad Chi-108,Gold
+C100974,2022-09-18,Name974,Surname974,45,M,Bajío,Querétaro,Ciudad Que-26,None
+C100975,2022-06-21,Name975,Surname975,57,F,CDMX,CDMX,Iztapalapa,None
+C100976,2024-06-16,Name976,Surname976,39,M,Centro,Hidalgo,Ciudad Hid-189,None
+C100977,2022-01-13,Name977,Surname977,37,F,CDMX,CDMX,Cuauhtémoc,Platinum
+C100978,2025-04-06,Name978,Surname978,36,F,CDMX,CDMX,Coyoacán,None
+C100979,2022-11-17,Name979,Surname979,31,F,Centro,Hidalgo,Ciudad Hid-165,None
+C100980,2025-09-04,Name980,Surname980,37,F,Occidente,Colima,Ciudad Col-151,None
+C100981,2022-11-25,Name981,Surname981,31,M,Centro,Hidalgo,Ciudad Hid-85,None
+C100982,2024-02-24,Name982,Surname982,36,M,Sureste,Quintana Roo,Ciudad Qui-168,None
+C100983,2024-02-16,Name983,Surname983,46,F,CDMX,CDMX,Coyoacán,None
+C100984,2024-06-29,Name984,Surname984,25,M,Sureste,Veracruz,Ciudad Ver-151,None
+C100985,2025-01-23,Name985,Surname985,44,M,Centro,Estado de México,Tlalnepantla,Platinum
+C100986,2022-11-14,Name986,Surname986,46,M,CDMX,CDMX,Coyoacán,None
+C100987,2022-08-24,Name987,Surname987,33,M,CDMX,CDMX,Cuauhtémoc,None
+C100988,2022-11-30,Name988,Surname988,18,M,CDMX,CDMX,Cuauhtémoc,None
+C100989,2023-01-11,Name989,Surname989,29,F,Sureste,Yucatán,Ciudad Yuc-123,None
+C100990,2025-03-06,Name990,Surname990,46,M,Occidente,Nayarit,Ciudad Nay-144,Silver
+C100991,2023-08-11,Name991,Surname991,34,F,Centro,Morelos,Ciudad Mor-189,None
+C100992,2023-05-28,Name992,Surname992,25,M,CDMX,CDMX,Coyoacán,None
+C100993,2025-08-12,Name993,Surname993,29,F,CDMX,CDMX,Miguel Hidalgo,Silver
+C100994,2025-09-05,Name994,Surname994,42,M,Bajío,Aguascalientes,Ciudad Agu-68,None
+C100995,2024-07-06,Name995,Surname995,39,F,Centro,Tlaxcala,Ciudad Tla-104,None
+C100996,2025-10-04,Name996,Surname996,32,F,Bajío,San Luis Potosí,Ciudad San-80,None
+C100997,2024-05-22,Name997,Surname997,31,M,Centro,Morelos,Ciudad Mor-159,None
+C100998,2025-06-06,Name998,Surname998,30,F,Occidente,Colima,Ciudad Col-53,None
+C100999,2022-09-27,Name999,Surname999,26,X,CDMX,CDMX,Miguel Hidalgo,None
+C101000,2024-03-08,Name1000,Surname1000,49,F,CDMX,CDMX,Cuauhtémoc,Silver
+C101001,2025-08-07,Name1001,Surname1001,31,F,Centro,Estado de México,Naucalpan,Gold
+C101002,2023-12-26,Name1002,Surname1002,45,M,Occidente,Nayarit,Ciudad Nay-106,None
+C101003,2025-04-03,Name1003,Surname1003,48,F,Centro,Estado de México,Tlalnepantla,None
+C101004,2022-01-05,Name1004,Surname1004,43,M,Centro,Hidalgo,Ciudad Hid-153,None
+C101005,2024-04-30,Name1005,Surname1005,30,M,CDMX,CDMX,Benito Juárez,None
+C101006,2022-03-19,Name1006,Surname1006,38,X,Sur,Guerrero,Ciudad Gue-44,None
+C101007,2023-07-28,Name1007,Surname1007,34,M,Occidente,Jalisco,Tlajomulco,Gold
+C101008,2022-05-12,Name1008,Surname1008,26,F,CDMX,CDMX,Iztapalapa,Silver
+C101009,2023-08-24,Name1009,Surname1009,37,F,Sur,Guerrero,Ciudad Gue-140,Platinum
+C101010,2024-12-01,Name1010,Surname1010,23,F,CDMX,CDMX,Cuauhtémoc,Gold
+C101011,2022-03-30,Name1011,Surname1011,45,X,Centro,Hidalgo,Ciudad Hid-90,None
+C101012,2023-02-06,Name1012,Surname1012,30,M,Sureste,Veracruz,Ciudad Ver-101,None
+C101013,2022-10-23,Name1013,Surname1013,36,M,Occidente,Nayarit,Ciudad Nay-97,None
+C101014,2025-08-11,Name1014,Surname1014,37,M,Centro,Hidalgo,Ciudad Hid-9,None
+C101015,2023-09-08,Name1015,Surname1015,32,M,Norte,Nuevo León,Monterrey,Gold
+C101016,2024-03-10,Name1016,Surname1016,39,M,Bajío,Aguascalientes,Ciudad Agu-12,None
+C101017,2023-02-26,Name1017,Surname1017,30,M,Norte,Nuevo León,Monterrey,Gold
+C101018,2024-11-12,Name1018,Surname1018,42,F,Centro,Puebla,San Andrés Cholula,None
+C101019,2023-07-29,Name1019,Surname1019,22,F,Centro,Estado de México,Toluca,Gold
+C101020,2022-05-23,Name1020,Surname1020,35,M,CDMX,CDMX,Miguel Hidalgo,Gold
+C101021,2024-09-19,Name1021,Surname1021,51,F,Sur,Chiapas,Ciudad Chi-69,Silver
+C101022,2023-10-27,Name1022,Surname1022,25,M,Centro,Puebla,San Andrés Cholula,Silver
+C101023,2022-05-25,Name1023,Surname1023,28,M,Sur,Chiapas,Ciudad Chi-182,None
+C101024,2025-06-02,Name1024,Surname1024,39,F,Sur,Chiapas,Ciudad Chi-182,Gold
+C101025,2024-10-03,Name1025,Surname1025,36,F,CDMX,CDMX,Coyoacán,Platinum
+C101026,2023-05-18,Name1026,Surname1026,37,F,Centro,Estado de México,Naucalpan,Silver
+C101027,2024-03-31,Name1027,Surname1027,38,M,CDMX,CDMX,Coyoacán,Silver
+C101028,2022-04-14,Name1028,Surname1028,40,F,Sureste,Veracruz,Ciudad Ver-28,Silver
+C101029,2024-11-28,Name1029,Surname1029,44,F,CDMX,CDMX,Benito Juárez,Gold
+C101030,2022-07-17,Name1030,Surname1030,38,F,Centro,Tlaxcala,Ciudad Tla-56,None
+C101031,2023-08-02,Name1031,Surname1031,32,F,Bajío,Querétaro,Ciudad Que-99,Gold
+C101032,2023-01-26,Name1032,Surname1032,40,F,CDMX,CDMX,Miguel Hidalgo,None
+C101033,2025-04-17,Name1033,Surname1033,51,F,Bajío,Zacatecas,Ciudad Zac-197,None
+C101034,2023-07-08,Name1034,Surname1034,33,F,Norte,Coahuila,Ciudad Coa-110,None
+C101035,2024-11-04,Name1035,Surname1035,25,X,Centro,Estado de México,Ecatepec,None
+C101036,2025-08-05,Name1036,Surname1036,44,F,CDMX,CDMX,Iztapalapa,None
+C101037,2023-04-23,Name1037,Surname1037,33,M,Sur,Chiapas,Ciudad Chi-77,None
+C101038,2025-06-08,Name1038,Surname1038,18,F,Centro,Morelos,Ciudad Mor-103,None
+C101039,2024-07-11,Name1039,Surname1039,42,M,Sureste,Yucatán,Ciudad Yuc-106,None
+C101040,2023-02-24,Name1040,Surname1040,29,M,Centro,Morelos,Ciudad Mor-109,None
+C101041,2022-06-06,Name1041,Surname1041,33,F,CDMX,CDMX,Benito Juárez,Silver
+C101042,2023-07-04,Name1042,Surname1042,37,F,CDMX,CDMX,Coyoacán,Platinum
+C101043,2025-01-25,Name1043,Surname1043,36,F,CDMX,CDMX,Benito Juárez,Silver
+C101044,2024-10-17,Name1044,Surname1044,40,M,Sureste,Quintana Roo,Ciudad Qui-112,Platinum
+C101045,2024-09-23,Name1045,Surname1045,30,F,Centro,Estado de México,Ecatepec,Silver
+C101046,2024-08-08,Name1046,Surname1046,39,M,Sur,Guerrero,Ciudad Gue-58,None
+C101047,2022-10-16,Name1047,Surname1047,32,X,Centro,Puebla,San Pedro Cholula,Silver
+C101048,2025-07-01,Name1048,Surname1048,41,X,CDMX,CDMX,Iztapalapa,Silver
+C101049,2022-07-15,Name1049,Surname1049,40,F,CDMX,CDMX,Miguel Hidalgo,None
+C101050,2023-08-21,Name1050,Surname1050,26,F,CDMX,CDMX,Coyoacán,None
+C101051,2023-06-01,Name1051,Surname1051,44,F,Centro,Morelos,Ciudad Mor-78,Silver
+C101052,2024-05-14,Name1052,Surname1052,29,F,Sur,Oaxaca,Ciudad Oax-75,None
+C101053,2025-02-15,Name1053,Surname1053,41,M,Centro,Morelos,Ciudad Mor-42,Silver
+C101054,2024-03-16,Name1054,Surname1054,37,M,Norte,Coahuila,Ciudad Coa-166,None
+C101055,2025-03-28,Name1055,Surname1055,51,F,CDMX,CDMX,Benito Juárez,Silver
+C101056,2024-03-25,Name1056,Surname1056,32,F,Bajío,San Luis Potosí,Ciudad San-68,None
+C101057,2022-08-16,Name1057,Surname1057,31,M,CDMX,CDMX,Iztapalapa,None
+C101058,2022-08-04,Name1058,Surname1058,34,F,Occidente,Michoacán,Ciudad Mic-181,None
+C101059,2024-08-05,Name1059,Surname1059,31,M,Centro,Puebla,Puebla,Silver
+C101060,2022-01-15,Name1060,Surname1060,41,F,CDMX,CDMX,Benito Juárez,Gold
+C101061,2025-03-26,Name1061,Surname1061,19,F,Bajío,Zacatecas,Ciudad Zac-33,Gold
+C101062,2025-07-08,Name1062,Surname1062,25,F,Centro,Morelos,Ciudad Mor-71,None
+C101063,2025-03-26,Name1063,Surname1063,24,F,CDMX,CDMX,Iztapalapa,Silver
+C101064,2022-02-16,Name1064,Surname1064,43,M,Bajío,Guanajuato,Ciudad Gua-56,None
+C101065,2022-11-20,Name1065,Surname1065,49,M,CDMX,CDMX,Benito Juárez,None
+C101066,2024-04-23,Name1066,Surname1066,33,F,Occidente,Nayarit,Ciudad Nay-105,None
+C101067,2022-05-10,Name1067,Surname1067,32,F,CDMX,CDMX,Iztapalapa,Silver
+C101068,2022-04-05,Name1068,Surname1068,35,M,CDMX,CDMX,Miguel Hidalgo,None
+C101069,2023-09-19,Name1069,Surname1069,44,F,CDMX,CDMX,Miguel Hidalgo,None
+C101070,2024-01-25,Name1070,Surname1070,26,M,Norte,Nuevo León,Monterrey,Silver
+C101071,2025-08-08,Name1071,Surname1071,36,F,CDMX,CDMX,Iztapalapa,Silver
+C101072,2024-03-04,Name1072,Surname1072,43,F,CDMX,CDMX,Coyoacán,None
+C101073,2025-07-30,Name1073,Surname1073,39,M,CDMX,CDMX,Miguel Hidalgo,None
+C101074,2022-03-10,Name1074,Surname1074,36,M,Occidente,Michoacán,Ciudad Mic-101,None
+C101075,2022-01-11,Name1075,Surname1075,43,F,Sur,Chiapas,Ciudad Chi-51,None
+C101076,2025-07-01,Name1076,Surname1076,18,F,CDMX,CDMX,Coyoacán,Silver
+C101077,2024-05-21,Name1077,Surname1077,40,F,Norte,Baja California,Ciudad Baj-74,None
+C101078,2023-07-04,Name1078,Surname1078,28,F,Occidente,Michoacán,Ciudad Mic-171,Silver
+C101079,2025-03-03,Name1079,Surname1079,18,F,Sur,Chiapas,Ciudad Chi-121,Gold
+C101080,2023-12-13,Name1080,Surname1080,39,F,Norte,Chihuahua,Ciudad Chi-143,None
+C101081,2022-01-23,Name1081,Surname1081,46,F,Sureste,Veracruz,Ciudad Ver-166,Platinum
+C101082,2024-03-25,Name1082,Surname1082,33,F,CDMX,CDMX,Coyoacán,None
+C101083,2022-12-12,Name1083,Surname1083,43,M,CDMX,CDMX,Cuauhtémoc,None
+C101084,2022-10-29,Name1084,Surname1084,49,M,Centro,Hidalgo,Ciudad Hid-143,None
+C101085,2022-12-29,Name1085,Surname1085,46,F,Centro,Tlaxcala,Ciudad Tla-5,None
+C101086,2023-01-31,Name1086,Surname1086,49,M,Sureste,Campeche,Ciudad Cam-83,None
+C101087,2022-08-06,Name1087,Surname1087,41,F,Centro,Estado de México,Toluca,None
+C101088,2022-05-21,Name1088,Surname1088,35,F,CDMX,CDMX,Benito Juárez,Silver
+C101089,2024-08-15,Name1089,Surname1089,20,F,Occidente,Nayarit,Ciudad Nay-182,Gold
+C101090,2025-05-18,Name1090,Surname1090,32,M,Centro,Morelos,Ciudad Mor-51,Silver
+C101091,2024-09-11,Name1091,Surname1091,26,M,Norte,Baja California,Ciudad Baj-10,None
+C101092,2024-09-19,Name1092,Surname1092,54,M,Bajío,San Luis Potosí,Ciudad San-140,Silver
+C101093,2024-04-07,Name1093,Surname1093,32,M,Sureste,Tabasco,Ciudad Tab-4,Silver
+C101094,2023-11-14,Name1094,Surname1094,35,M,Occidente,Michoacán,Ciudad Mic-95,Gold
+C101095,2024-09-30,Name1095,Surname1095,39,F,Occidente,Michoacán,Ciudad Mic-146,Gold
+C101096,2022-12-22,Name1096,Surname1096,34,F,Centro,Tlaxcala,Ciudad Tla-80,Gold
+C101097,2024-10-04,Name1097,Surname1097,49,F,Bajío,Aguascalientes,Ciudad Agu-36,None
+C101098,2025-09-09,Name1098,Surname1098,28,F,Occidente,Nayarit,Ciudad Nay-25,Silver
+C101099,2025-03-02,Name1099,Surname1099,36,M,Sur,Guerrero,Ciudad Gue-98,None
+C101100,2024-06-06,Name1100,Surname1100,27,F,Bajío,Aguascalientes,Ciudad Agu-164,Platinum
+C101101,2022-05-07,Name1101,Surname1101,22,F,Bajío,San Luis Potosí,Ciudad San-101,None
+C101102,2025-02-03,Name1102,Surname1102,28,M,Centro,Morelos,Ciudad Mor-195,None
+C101103,2024-10-05,Name1103,Surname1103,34,F,Sureste,Campeche,Ciudad Cam-9,None
+C101104,2023-08-27,Name1104,Surname1104,30,M,Centro,Hidalgo,Ciudad Hid-61,Silver
+C101105,2024-10-10,Name1105,Surname1105,28,F,Norte,Tamaulipas,Ciudad Tam-53,None
+C101106,2022-02-20,Name1106,Surname1106,21,X,CDMX,CDMX,Benito Juárez,None
+C101107,2024-11-18,Name1107,Surname1107,33,M,CDMX,CDMX,Iztapalapa,Platinum
+C101108,2025-08-12,Name1108,Surname1108,20,F,Occidente,Michoacán,Ciudad Mic-146,Gold
+C101109,2025-08-13,Name1109,Surname1109,41,F,Occidente,Colima,Ciudad Col-171,None
+C101110,2024-02-18,Name1110,Surname1110,35,F,CDMX,CDMX,Miguel Hidalgo,None
+C101111,2024-03-24,Name1111,Surname1111,21,M,Centro,Hidalgo,Ciudad Hid-163,Gold
+C101112,2025-10-01,Name1112,Surname1112,31,F,CDMX,CDMX,Miguel Hidalgo,Gold
+C101113,2023-02-24,Name1113,Surname1113,27,M,CDMX,CDMX,Cuauhtémoc,None
+C101114,2025-04-20,Name1114,Surname1114,37,M,Occidente,Nayarit,Ciudad Nay-63,Silver
+C101115,2024-09-09,Name1115,Surname1115,46,M,Occidente,Jalisco,Tlajomulco,None
+C101116,2024-04-04,Name1116,Surname1116,18,F,Centro,Puebla,Puebla,Gold
+C101117,2024-10-21,Name1117,Surname1117,35,F,CDMX,CDMX,Iztapalapa,Silver
+C101118,2023-07-21,Name1118,Surname1118,33,F,Bajío,Aguascalientes,Ciudad Agu-121,None
+C101119,2023-01-06,Name1119,Surname1119,40,F,Centro,Tlaxcala,Ciudad Tla-105,None
+C101120,2024-07-24,Name1120,Surname1120,36,M,CDMX,CDMX,Miguel Hidalgo,Gold
+C101121,2023-10-23,Name1121,Surname1121,27,M,Sureste,Campeche,Ciudad Cam-4,Silver
+C101122,2024-08-26,Name1122,Surname1122,31,M,Occidente,Jalisco,Tlaquepaque,None
+C101123,2025-08-25,Name1123,Surname1123,27,M,Sur,Chiapas,Ciudad Chi-93,Silver
+C101124,2025-03-06,Name1124,Surname1124,44,M,Centro,Estado de México,Toluca,Silver
+C101125,2022-07-21,Name1125,Surname1125,34,M,Norte,Tamaulipas,Ciudad Tam-169,None
+C101126,2022-11-09,Name1126,Surname1126,51,M,Centro,Hidalgo,Ciudad Hid-173,Silver
+C101127,2022-04-27,Name1127,Surname1127,33,M,Occidente,Nayarit,Ciudad Nay-178,Silver
+C101128,2024-07-25,Name1128,Surname1128,28,M,Centro,Tlaxcala,Ciudad Tla-28,Gold
+C101129,2023-07-29,Name1129,Surname1129,20,M,Norte,Coahuila,Ciudad Coa-170,None
+C101130,2022-09-01,Name1130,Surname1130,18,F,Sur,Chiapas,Ciudad Chi-80,None
+C101131,2023-06-21,Name1131,Surname1131,20,F,CDMX,CDMX,Benito Juárez,None
+C101132,2022-03-16,Name1132,Surname1132,36,F,CDMX,CDMX,Miguel Hidalgo,Silver
+C101133,2023-01-21,Name1133,Surname1133,39,M,Centro,Morelos,Ciudad Mor-76,Silver
+C101134,2025-05-18,Name1134,Surname1134,20,M,Norte,Baja California,Ciudad Baj-116,Gold
+C101135,2023-04-20,Name1135,Surname1135,42,F,Norte,Tamaulipas,Ciudad Tam-69,Silver
+C101136,2023-02-22,Name1136,Surname1136,30,M,CDMX,CDMX,Coyoacán,None
+C101137,2022-12-13,Name1137,Surname1137,35,M,Sur,Guerrero,Ciudad Gue-98,Platinum
+C101138,2023-10-02,Name1138,Surname1138,49,M,Occidente,Jalisco,Tlajomulco,None
+C101139,2024-07-27,Name1139,Surname1139,42,M,Norte,Chihuahua,Ciudad Chi-1,Gold
+C101140,2024-08-12,Name1140,Surname1140,32,M,Bajío,Aguascalientes,Ciudad Agu-167,None
+C101141,2024-05-25,Name1141,Surname1141,26,M,Centro,Puebla,Puebla,Silver
+C101142,2024-02-02,Name1142,Surname1142,18,F,Occidente,Jalisco,Guadalajara,Silver
+C101143,2025-04-17,Name1143,Surname1143,28,M,CDMX,CDMX,Coyoacán,Silver
+C101144,2025-04-20,Name1144,Surname1144,32,M,CDMX,CDMX,Cuauhtémoc,None
+C101145,2023-10-26,Name1145,Surname1145,25,F,Norte,Sonora,Ciudad Son-96,None
+C101146,2022-01-25,Name1146,Surname1146,33,M,Norte,Coahuila,Ciudad Coa-17,Silver
+C101147,2025-04-18,Name1147,Surname1147,35,M,Sureste,Yucatán,Ciudad Yuc-112,Gold
+C101148,2023-12-11,Name1148,Surname1148,32,F,Centro,Puebla,San Pedro Cholula,None
+C101149,2025-03-30,Name1149,Surname1149,28,M,Norte,Nuevo León,Monterrey,Gold
+C101150,2022-06-26,Name1150,Surname1150,36,M,Centro,Tlaxcala,Ciudad Tla-91,None
+C101151,2022-10-12,Name1151,Surname1151,38,F,Norte,Tamaulipas,Ciudad Tam-88,None
+C101152,2022-03-04,Name1152,Surname1152,24,M,Occidente,Michoacán,Ciudad Mic-163,Silver
+C101153,2024-09-29,Name1153,Surname1153,47,F,CDMX,CDMX,Cuauhtémoc,Silver
+C101154,2023-10-24,Name1154,Surname1154,33,F,Centro,Hidalgo,Ciudad Hid-174,Platinum
+C101155,2023-10-28,Name1155,Surname1155,34,M,Occidente,Colima,Ciudad Col-170,Silver
+C101156,2022-06-05,Name1156,Surname1156,40,F,CDMX,CDMX,Cuauhtémoc,None
+C101157,2024-12-08,Name1157,Surname1157,36,F,Bajío,Aguascalientes,Ciudad Agu-167,None
+C101158,2024-08-24,Name1158,Surname1158,43,M,Sur,Guerrero,Ciudad Gue-90,None
+C101159,2024-04-28,Name1159,Surname1159,37,F,Sur,Chiapas,Ciudad Chi-49,None
+C101160,2025-01-12,Name1160,Surname1160,28,M,Norte,Nuevo León,San Pedro,Silver
+C101161,2025-10-16,Name1161,Surname1161,37,F,CDMX,CDMX,Miguel Hidalgo,None
+C101162,2023-11-20,Name1162,Surname1162,24,M,Occidente,Colima,Ciudad Col-190,None
+C101163,2022-05-28,Name1163,Surname1163,35,M,Sureste,Yucatán,Ciudad Yuc-38,None
+C101164,2022-12-08,Name1164,Surname1164,34,M,Bajío,Querétaro,Ciudad Que-151,None
+C101165,2023-04-21,Name1165,Surname1165,32,F,Sureste,Campeche,Ciudad Cam-150,None
+C101166,2024-12-22,Name1166,Surname1166,33,M,CDMX,CDMX,Iztapalapa,Gold
+C101167,2025-10-15,Name1167,Surname1167,18,M,Centro,Morelos,Ciudad Mor-132,Silver
+C101168,2023-07-15,Name1168,Surname1168,29,M,Bajío,Zacatecas,Ciudad Zac-177,Silver
+C101169,2022-11-23,Name1169,Surname1169,35,F,Sureste,Campeche,Ciudad Cam-59,Silver
+C101170,2025-03-10,Name1170,Surname1170,35,F,Sur,Guerrero,Ciudad Gue-68,None
+C101171,2024-09-16,Name1171,Surname1171,25,F,Norte,Tamaulipas,Ciudad Tam-199,Gold
+C101172,2022-08-03,Name1172,Surname1172,45,F,CDMX,CDMX,Coyoacán,None
+C101173,2023-03-11,Name1173,Surname1173,26,F,Centro,Estado de México,Toluca,None
+C101174,2024-08-09,Name1174,Surname1174,43,M,Norte,Chihuahua,Ciudad Chi-130,Silver
+C101175,2023-12-24,Name1175,Surname1175,38,F,Occidente,Colima,Ciudad Col-49,None
+C101176,2025-09-03,Name1176,Surname1176,28,F,Centro,Hidalgo,Ciudad Hid-126,Silver
+C101177,2022-02-01,Name1177,Surname1177,50,X,CDMX,CDMX,Cuauhtémoc,None
+C101178,2023-11-01,Name1178,Surname1178,23,F,Centro,Tlaxcala,Ciudad Tla-159,Silver
+C101179,2022-10-12,Name1179,Surname1179,42,M,CDMX,CDMX,Iztapalapa,None
+C101180,2025-08-21,Name1180,Surname1180,43,M,Norte,Chihuahua,Ciudad Chi-111,None
+C101181,2023-03-05,Name1181,Surname1181,28,F,Centro,Morelos,Ciudad Mor-168,Silver
+C101182,2022-10-13,Name1182,Surname1182,47,F,Centro,Estado de México,Naucalpan,None
+C101183,2025-03-13,Name1183,Surname1183,32,F,Centro,Estado de México,Ecatepec,None
+C101184,2024-11-08,Name1184,Surname1184,37,F,Norte,Sonora,Ciudad Son-48,None
+C101185,2022-01-18,Name1185,Surname1185,36,F,Centro,Estado de México,Naucalpan,Silver
+C101186,2024-02-08,Name1186,Surname1186,33,M,Bajío,Guanajuato,Ciudad Gua-51,Silver
+C101187,2023-08-13,Name1187,Surname1187,41,F,Centro,Tlaxcala,Ciudad Tla-43,None
+C101188,2025-10-26,Name1188,Surname1188,41,M,Occidente,Michoacán,Ciudad Mic-98,Platinum
+C101189,2025-04-13,Name1189,Surname1189,18,M,Occidente,Michoacán,Ciudad Mic-183,Gold
+C101190,2024-10-06,Name1190,Surname1190,46,M,Sur,Guerrero,Ciudad Gue-177,Silver
+C101191,2022-07-13,Name1191,Surname1191,19,F,Sur,Oaxaca,Ciudad Oax-124,Silver
+C101192,2023-05-17,Name1192,Surname1192,43,M,Bajío,Querétaro,Ciudad Que-80,None
+C101193,2024-09-14,Name1193,Surname1193,44,M,Centro,Tlaxcala,Ciudad Tla-185,Silver
+C101194,2025-02-10,Name1194,Surname1194,24,F,Norte,Chihuahua,Ciudad Chi-111,None
+C101195,2022-04-24,Name1195,Surname1195,30,M,Sureste,Campeche,Ciudad Cam-143,None
+C101196,2025-05-30,Name1196,Surname1196,24,F,Norte,Coahuila,Ciudad Coa-27,Platinum
+C101197,2024-08-04,Name1197,Surname1197,32,F,Centro,Estado de México,Toluca,Silver
+C101198,2024-04-10,Name1198,Surname1198,31,F,Centro,Tlaxcala,Ciudad Tla-196,None
+C101199,2025-07-11,Name1199,Surname1199,41,F,Centro,Morelos,Ciudad Mor-192,None
